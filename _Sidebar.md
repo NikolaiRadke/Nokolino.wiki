@@ -4,9 +4,9 @@
 
 [Home](Home)  
 [Was kann Nokolino?](Was-kann-Nokolino)  
-
 [Anleitung](Anleitung)  
-[Benötige Module](NOKOlinos-Module)  
+[Bausatz](Nokolino-Bausatz)  
+
 [Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
 [Benötigtes Material](NOKOlinos-Material)  
 [Einkaufsliste](Einkaufsliste)  
