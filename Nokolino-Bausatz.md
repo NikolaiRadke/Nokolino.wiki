@@ -8,4 +8,4 @@ Im Grunde sind es zwei Bausätze in einem: der **technische Bausatz** und der **
 
 ### Weiter...
 Aufgabe für das nächste Kapitel: Die lustige rosa (antistatische) Tüte öffnen und den Inhalt anschauen. **Achtung**: Darin sind auch Kleinteile, die leicht verloren gehen können. Bereit?  
-[Hier get es weiter](Bausatz_Technik).
+[Hier geht es weiter](Bausatz_Technik).
