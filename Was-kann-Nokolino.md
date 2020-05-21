@@ -9,30 +9,33 @@ Wenn rumsitzen und ab und an einen Kommentar von sich geben ein Können ist, so 
 
 ### Ah ja. Und was kann er ...rein technisch?
   
-Wird seine Taste gedrückt, fängt er an zu lachen. Wenn er einfach nur eingeschaltet ist, so sagt er statistisch alle 10 Minuten etwas zufällig ausgewähltes. Das ist doch eine ganze Menge für ein Stoffmonster!  
+Wird seine Taste gedrückt, fängt er an zu lachen. Wenn er einfach nur eingeschaltet ist, so sagt er statistisch alle 10 Minuten etwas zufällig ausgewähltes. Das ist doch eine ganze Menge für ein Stoffmonster!
   
 **Bauchtaste**  
   
 ![NOKOlino Bauch](http://www.nikolairadke.de/NOKOlino_2/nokolino_bauch.png)  
 Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrecklich kitzelig. Diese Taste besteht eigenlich aus vier Einzeltastern, die zusammen eine große Schaltfläche ergeben. Kann man nicht verfehlen.    
   
-**USB-Anschluss und Ein-/Ausschalter**  
+**USB-Anschluss**  
   
 ![NOKOlino_USB](http://www.nikolairadke.de/NOKOlino_2/nokolino_usb.png)  
-Über zwei Tage lang unterhält er seine Mitmenschen und Mitmonster, bevor er wieder zum Füttern an die Steckdose muss. Und das Beste: Man kann ihn ausschalten, sofern man nicht gerne nachts geweckt werden will.  
+Etwa drei Tage lang unterhält er seine Mitmenschen und Mitmonster, bevor er wieder zum Füttern an die Steckdose muss. Über den USB-Port kann auch ein neues Sprachset eingespielt werden. Das funktioniert fast wie bei einem USB-Stick. Wird nur eine Datei aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.  
+
+**Ein- und Ausschalter
+
+Und das Beste: Man kann ihn ausschalten, sofern man nicht gerne nachts geweckt werden will. Das schont Nerven und Akku. 
 
 ### Was kann man also mit ihm machen??
-Nun, was kann man mit einem Hamster machen? Gerne haben. Anfassen. Knuddeln. Mitnehmen. Freunden zeigen. Mitmenschen ärgern und NOKOlino unter das Bett legen, denn ein anständiges Monster mag Faxen!  
+Nun, was kann man mit einem Hamster machen? Gerne haben. Anfassen. Knuddeln. Mitnehmen. Freunden zeigen. Mitmenschen ärgern und Nokolino unter das Bett legen, denn ein anständiges Monster mag Faxen!  
 
 ### Anleitung
-Wie man NOKOlino bedient, wird in der (äußerst knappen) [Anleitung](Anleitung) beschrieben. Die liegt als PDF vor.
+Wie man Nokolino bedient, wird in der (äußerst knappen) [Anleitung](Anleitung) beschrieben. Die liegt als PDF vor.
 
 ### Geht da noch mehr?
 Ja! Es gibt noch einige optionale Features, die im entsprechenden [Kapitel](Optional) behandelt werden. Wer also an den folgenden Features interessiert wäre, muss dort vorher einen Blick reinwerfen:
-* NOKOlino mit Startton  
-* NOKOlino mit Fototransistor  
+* Nokolino ohne Startton  
+* NOKOlino mit Fototransistor    
 * NOKOlino kabellos  
-* NOKOlino nachträglich bespielbar  
   
 ### Weiter geht's
-Dieses Wiki soll wie bei NOKO jedoch keine Funktionsbeschreibung sein - dafür gibt es ja die Anleitung - hier soll beschrieben werden, wie jeder NOKOlino selber bauen kann. Daher geht es an dieser Stelle weiter mit der Beschreibung der verwendeten [Module](NOKOlinos-Module).
+Genau. Weiter geht es mit der Beschreibung des [Bausatzes](Nokolino-Bausatz).
