@@ -21,7 +21,8 @@ In diesem Wiki - so heißen die Anleitungen auf GitHub - soll Schritt für Schri
 ## Inhalt
 
 [Home](Home)  
-[Was kann NOKOlino?](Was-kann-NOKOlino)  
+[Was kann Nokolino?](Was-kann-Nokolino)  
+
 [Anleitung](Anleitung)  
 [Benötige Module](NOKOlinos-Module)  
 [Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
