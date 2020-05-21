@@ -8,7 +8,7 @@ Stand: 21.05.2020 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino/wik
 
 Herzlichen Glückwunsch! Dieser Bausatz ist eine Tüte purer Macht! Halten wir uns nicht mit blinken LEDs, klickenden Relais und pieksenden Dupond-Steckern auf, erschaffen wir Leben! Erschaffen wir ein Monster! Erschaffen wir Nokolino! Nokolino frech und redet fröhlich mit seiner Umgebung. Ohne Wlan, ohne Display, ohne Schnickschnack, Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist auch für weniger begabte Hände, wie die seines Erfinders, sehr leicht zu bauen.
 
-Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokoino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. 
+Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokoino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. Wird nur ein einziges Lied über USB aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.
   
 ![NOKOlino stilisiert](http://www.nikolairadke.de/Nokolino/nokolino.png)
   
