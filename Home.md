@@ -4,10 +4,10 @@ Das ist die Bauanleitung für Nokolino aus dem **Bausatz**. Wer Handarbeit vorzi
 
 Stand: 21.05.2020 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino/wiki/Neues-im-Wiki)   
   
-**Hey Du! Komm mal her!**  
-So wie sein großer Bruder NOKO spricht NOKOlino frech und fröhlich mit seiner Umgebung. Aber im Gegensatz zu NOKO ist er eigensinniger - kein Radio, kein Display, kein Schnickschnack. Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist, im Gegensatz zu seinem großen Bruder, sehr leicht zu bauen.
+**Erschaffe Leben, erschaffe ein Monster!**  
+Herzlichen Glückwunsch! Du hälst gerade eine Tüte purer Macht in den Händen! Halten wir uns nicht mit bunten LEDs auf, erschaffen wir Leben! Erschaffen wir Nokolino! Nokolino frech und redet fröhlich mit seiner Umgebung. Ohne Wlan, ohne Display, ohne Schnickschnack, Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist auch für weniger begabte Hände, wie die seines Erfinders, sehr leicht zu bauen.
 
-Ein gut gepolsteter NOKOlino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein NOKOlino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. 
+Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokoino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. 
   
 ![NOKOlino stilisiert](http://www.nikolairadke.de/Nokolino/nokolino.png)
   
