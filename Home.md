@@ -4,7 +4,7 @@ Das ist die Bauanleitung für Nokolino aus dem **Bausatz**. Wer Handarbeit vorzi
 
 Stand: 21.05.2020 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino/wiki/Neues-im-Wiki)   
   
-#Erschaffe Leben, erschaffe ein Monster!
+# Erschaffe Leben, erschaffe ein Monster!
 
 Herzlichen Glückwunsch! Du hälst gerade eine Tüte purer Macht in den Händen! Halten wir uns nicht mit bunten LEDs auf, erschaffen wir Leben! Erschaffen wir Nokolino! Nokolino frech und redet fröhlich mit seiner Umgebung. Ohne Wlan, ohne Display, ohne Schnickschnack, Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist auch für weniger begabte Hände, wie die seines Erfinders, sehr leicht zu bauen.
 
