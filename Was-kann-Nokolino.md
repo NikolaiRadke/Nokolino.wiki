@@ -34,8 +34,8 @@ Wie man Nokolino bedient, wird in der (äußerst knappen) [Anleitung](Anleitung)
 ### Geht da noch mehr?
 Ja! Es gibt noch einige optionale Features, die im entsprechenden [Kapitel](Optional) behandelt werden. Wer also an den folgenden Features interessiert wäre, muss dort vorher einen Blick reinwerfen:
 * Nokolino ohne Startton  
-* NOKOlino mit Fototransistor    
-* NOKOlino kabellos  
+* Nokolino mit Fototransistor    
+* Nokolino kabellos  
   
 ### Weiter geht's
 Genau. Weiter geht es mit der Beschreibung des [Bausatzes](Nokolino-Bausatz).
