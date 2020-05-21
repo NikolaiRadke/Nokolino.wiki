@@ -1,4 +1,4 @@
-# Wer oder was ist Nokolino?
+# Wer oder was ist überhaupt Nokolino?
 
 Nokolino ist jetzt zu Hause, der kleine Bruder von Noko. Der kleine freche Bruder von Noko. Nein, der kleine NOCH frechere Bruder von Noko. Denn während Noko noch Musik spielen und seinen Besitzer wecken kann, ein Licht in der Nacht bietet und immer die Uhrzeit weiß, ist Nokolino nur frech. Aber er ist ja noch so klein und kann das, was sein großer Bruder alles kann, noch nicht. Dafür ist er niedlich, klein und ein witziger Begleiter.  
   
@@ -21,7 +21,7 @@ Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrec
 ![NOKOlino_USB](http://www.nikolairadke.de/NOKOlino_2/nokolino_usb.png)  
 Etwa drei Tage lang unterhält er seine Mitmenschen und Mitmonster, bevor er wieder zum Füttern an die Steckdose muss. Über den USB-Port kann auch ein neues Sprachset eingespielt werden. Das funktioniert fast wie bei einem USB-Stick. Wird nur eine Datei aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.  
 
-**Ein- und Ausschalter
+**Ein- und Ausschalter**  
 
 Und das Beste: Man kann ihn ausschalten, sofern man nicht gerne nachts geweckt werden will. Das schont Nerven und Akku. 
 
