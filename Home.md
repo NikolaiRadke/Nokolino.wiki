@@ -16,13 +16,7 @@ Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierig
 Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der Hülle ca. **noch eine Stunde**. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine (oder ausdauernde Hände) und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Im Bausatz befindet sich **alles Material**, was zum Bau benötigt wird. Der Microcontroller **ATtiny** ist vorprogrammiert und das MP3-Modul bereits mit dem **Nokolino-Sprachset** versehen. Es kann also sofort losgehen!  
   
 ### Über dieses Wiki
-In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKOlino gelangt. Struktur und auch Texte ähneln dem NOKO-Wiki, zur Wiedererkennung, aus Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den ATtiny zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann NOKOlino erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
-
-### Benötigte Software:
-* Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
-* Arduino IDE 1.6.6 oder neuer 
-* AVR Boards 1.6.9 oder neuer 
-* attiny Boards 1.0.2 von David A. Mellis  
+In diesem Wiki - so heißen die Anleitungen auf GitHub - soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen Nokolino gelangt. Zunächst wird der Bau des technischen Innenlebens erklärt, dann folgt die monströse Flauschhülle. Anschließend wird beschrieben, wie Nokolino mit einer anderen Programmierung oder einem anderen Sprachset versehen werden kann. Wer seinen Nokolino also etwas individueller möchte, sollte mit diesen Kapiteln beginnen.
 
 ## Inhalt
 
