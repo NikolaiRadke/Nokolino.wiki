@@ -6,12 +6,15 @@
 [Was kann Nokolino?](Was-kann-Nokolino)  
 [Anleitung](Anleitung)  
 [Bausatz](Nokolino-Bausatz)  
+[Bausatz Technik](Bausatz_Technik)  
+
+[ATtiny programmieren](Attiny_programmieren)  
 
 [Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
 [Benötigtes Material](NOKOlinos-Material)  
 [Einkaufsliste](Einkaufsliste)  
 
-[ATtiny programmieren](Attiny_programmieren)  
+
 [MP3s aufspielen](MP3s-aufspielen)  
 [Bauanleitung Prototyp](Prototyp)  
 [Bauanleitung Technik](NOKOlino_Technik)  
