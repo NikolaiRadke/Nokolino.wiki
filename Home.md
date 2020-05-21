@@ -1,6 +1,6 @@
 # ![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino_back.jpg)
 
-Das ist die Bauanleitung für Nokolino aus dem **Bausatz**. Wer Handarbeit vorzieht, sollte zum alten [Nokolino](https://github.com/NikolaiRadke/Nokoino_diy/wiki) wechseln.  
+Das ist die Bauanleitung für Nokolino aus dem **Bausatz**. Wer Handarbeit vorzieht, sollte zum alten [Nokolino](https://github.com/NikolaiRadke/Nokolino_diy/wiki) wechseln.  
 
 Stand: 21.05.2020 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino/wiki/Neues-im-Wiki)   
   
