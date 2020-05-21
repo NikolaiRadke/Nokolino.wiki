@@ -4,12 +4,13 @@ Zunächst werden alle Bauteile vorgestellt, die in der Tüte stecken, um sie dan
 
 *Fotos: Nikolai Radke*
 
-### ATtiny  
+### ATtiny85  
   
 ![ATtiny](http://www.nikolairadke.de/Nokolino/attiny.png)  
   
-Ein Microcontroller aus dem Hause ATMEL, eng verwandt mit den **Arduinos**: Ebenso einfach zu programmieren, robust, stromsparend und sehr SEHR klein - ideal für ein kleines Monster oder andere kleinere Projekte. Für NOKOlino kommen der **ATtiny85** (8kb Flash, 512 Bytes RAM, 512 Bytes EEPROM) oder der **ATtiny45** (4kb Flash, 256 Bytes RAM, 256 Bytes EEPROM) in Frage. Der preisliche Unterschied liegt bei nur wenigen Cent. Die Controller gibt es ab etwa **1€**.  
+Ein Microcontroller aus dem Hause ATMEL, eng verwandt mit den **Arduinos**: Ebenso einfach zu programmieren, robust, stromsparend und sehr SEHR klein - ideal für ein kleines Monster oder andere kleinere Projekte. Der Bausatz enthält den **ATtiny85** (8kb Flash, 512 Bytes RAM, 512 Bytes EEPROM), auch wenn ebenso gut der kleinere Bruder, der **ATtiny45** (4kb Flash, 256 Bytes RAM, 256 Bytes EEPROM) in Frage käme. Der preisliche Unterschied liegt bei nur wenigen Cent, somit bieten sich mehr Möglichkeiten, sollte Nokolino mal auf eigene Initiative neu programmiert und erweitert werden.  
 
-Programmiert wird auch der ATiny über die Arduino-IDE. Die muss jedoch erst noch entsprechend angepasst werden. Außerdem benötigt er zum Flashen einen Programmierer oder wie in diesem Wiki beschrieben einen **Arduino** (Uno, Nano,...)  
+Der ATtiny ist bereits mit einem **Bootloader** und mit der **Nokolino-Software** versehen, er muss also nicht programmiert werden. Es sind keine Programmierkenntnisse nötig. 
 
-Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der NOKOlino-Software wird ausführlich auch für Programmierunkundige beschrieben.  
+Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann dies gerne (auf eigene Gefahr!) tun. Die Kompilierung der Nokolino-Software und das Flashen wird ausführlich auch für Programmierunkundige beschrieben im späteren Kapitel [ATtiny programmieren](Attiny_programmieren) beschrieben.  
+
