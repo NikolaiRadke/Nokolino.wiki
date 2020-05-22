@@ -40,7 +40,9 @@ Damit Nokolino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm**
   
 ![Akku](http://www.nikolairadke.de/Nokolino/akku.jpg)  
   
-Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und kräftigen 1200mAh, damit sollte Nokolino etwa **drei Tage** ohne Stromnetz überstehen. Der verwendete Akku verfügt über eine integrierte **Schutzschaltung** als Überlastungsschutz. Er wird mit seinem **Walkera-Stecker** an zwei Pins angeschlossen und an die Unterseite der Hauptplatine mit dem Klebepad geklebt.
+Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und kräftigen 1200mAh, damit sollte Nokolino etwa **drei Tage** ohne Stromnetz überstehen. Der verwendete Akku verfügt über eine integrierte **Schutzschaltung** als Überlastungsschutz. Er wird mit seinem **Walkera-Stecker** an zwei Pins angeschlossen und an die Unterseite der Hauptplatine mit dem Klebepad geklebt.  
+  
+Um Kurzschlüsse zu vermeiden hat er eine eigene Tüte.  
   
 ### Lademodul TP4056-Protect  
 
