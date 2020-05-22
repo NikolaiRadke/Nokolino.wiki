@@ -72,6 +72,6 @@ Auf die vier **Taster** wird die obere Platine geschraubt und so mit der unteren
 
 ![Kram](http://www.nikolairadke.de/Nokolino/kram.jpg)  
   
-Vier **M2-8mm Schrauben** mit dazugehörigen **Muttern** halten den Lautsprecher an der oberen Platine. Der **Sockel** sorgt dafür, dass der ATtiny herausgenommen werden kann, um ihn ggf. neu zu programmieren. Die beiden **Winkelpins** dienen als Anschluss für den Akku und der **lötfreie USB-Stecker** kommt in das MP3-Modul, damit Nokolino jederzeit ein neues Sprachset bekommen kann.  
+Vier **M2-8mm Schrauben** mit dazugehörigen **Muttern** halten den Lautsprecher an der oberen Platine. Der **Sockel** sorgt dafür, dass der ATtiny herausgenommen werden kann, um ihn ggf. neu zu programmieren. Die beiden **Winkelpins** dienen als Anschluss für den Akku und der **lötfreie USB-Stecker** kommt in das MP3-Modul, damit Nokolino jederzeit ein neues Sprachset bekommen kann. Der Stecker hat eine eigene Tüte, damit er den Transport gut übersteht.    
 
 
