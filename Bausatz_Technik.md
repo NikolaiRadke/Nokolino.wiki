@@ -1,6 +1,6 @@
 # Bausatz Technik
 
-Zunächst werden alle Bauteile vorgestellt, die in der Tüte stecken, um sie dann im nächsten Kapitel zu Nokolinos Innenleben zusammen zu bauen. Der Lötkolben kann also noch in Ruhe aufwärmen.
+Zunächst werden alle Bauteile vorgestellt, die in der Tüte stecken, um sie dann in den kommenden Kapiteln zu Nokolinos Innenleben zusammen zu bauen. Der Lötkolben kann also noch in Ruhe aufwärmen.
 
 ![Bausatz](http://www.nikolairadke.de/Nokolino/bausatz_technik.jpg)
 
