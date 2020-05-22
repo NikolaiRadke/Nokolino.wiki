@@ -21,7 +21,7 @@ Zum Zusammenbau braucht es natürlich Werkzeug. Je nach Bausatz is schon welches
 * **Lötkolben** zum Auflöten der Komponenten und Kabel.  
 * **Lötzinn** zum - richtig - Löten. Gutes Lot ist täglich Brot. Boah, ist der Reim schlecht.    
 * **Zange** zum Abisolieren und Schneiden der Kabel sowie zum Kürzen der Pins.  
-* **Multimeter** zum testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.  
+* **Multimeter** zum Testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.  
 * **Entlötpumpe** zur Fehlerkorrektur. Braucht nicht jeder, Nokolinos Erschaffer hingegen ständig.  
   
 ### Über dieses Wiki
