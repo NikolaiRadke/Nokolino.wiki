@@ -2,7 +2,7 @@
 
 Jetzt ist Beschehrung! Was ist denn da alles drin? Eine Tüte Elektronikkram, eine Tüte Füllwatte, zwei Stoffe, zwei Stücke Filz und ein bisschen Garn. Das ist alles? Wie soll das zu einem schrecklichen Monster werden?  
   
-![Bausatz](http://www.nikolairadke.de/Nokolino/bausatz.jpg)  
+![Bausatz](http://www.nikolairadke.de/Nokolino/bausatz1.jpg)  
 
 Im Grunde sind es zwei Bausätze in einem: der **technische Bausatz** und der **Nähbausatz**. Zunächst wird der technische Bausatz vorgestellt und dann zu einem Innenleben zusammengebaut. Anschließend folgt die flauschige Hülle. Die Nähsachen können also erstmal wieder zurück in den Beutel. Wegen der Sicherheit.    
 
