@@ -47,6 +47,7 @@ Alle anderen [starten hier](Was-kann-Nokolino).
 [Der Bausatz](Nokolino-Bausatz)  
 [Bausatz Technik](Bausatz_Technik) 
 [Bausatz Hülle](Bausatz_Huelle)  
+[Bauanleitung Technik](Bauanleitung_Technik)  
   
 [Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
 [Benötigtes Material](NOKOlinos-Material)  
@@ -54,7 +55,6 @@ Alle anderen [starten hier](Was-kann-Nokolino).
 [Der ATtiny](Attiny)  
 [MP3s aufspielen](MP3s-aufspielen)  
 [Bauanleitung Prototyp](Prototyp)  
-[Bauanleitung Technik](NOKOlino_Technik)  
 [Teil 1: Platinen](1_NOKOlino_Platine)  
 [Teil 2: Stromversorgung](2_NOKOlino_Stromversorgung)  
 [Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
