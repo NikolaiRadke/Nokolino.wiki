@@ -22,6 +22,7 @@ Zum Zusammenbau braucht es natürlich Werkzeug. Je nach Bausatz is schon welches
 * **Lötzinn** zum - richtig - Löten. Gutes Lot ist täglich Brot. Boah, ist der Reim schlecht.    
 * **Zange** zum Abisolieren und Schneiden der Kabel sowie zum Kürzen der Pins.  
 * **Multimeter** zum testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.  
+* **Entlötpumpe** zur Fehlerkorrektur. Braucht nicht jeder, Nokolinos Erschaffer hingegen ständig.  
   
 ### Über dieses Wiki
 In diesem Wiki - so heißen die Anleitungen auf GitHub - soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen Nokolino gelangt. Zunächst wird der Bau des technischen Innenlebens erklärt, dann folgt die monströse Flauschhülle. Anschließend wird beschrieben, wie Nokolino mit einer anderen Programmierung oder einem anderen Sprachset versehen werden kann. Wer seinen Nokolino also etwas individueller möchte, sollte mit diesen Kapiteln beginnen.
