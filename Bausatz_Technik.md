@@ -62,6 +62,12 @@ Geladen wird Nokolinos Akku über dieses Modul mit **5V, 1A**. Es einen integrie
 
 4x1m **Litze** mit 0,14mm² Querschnitt in vier frischen Farben. Genug für Nokolino und eigene Projekte. Dazu 20cm **Klingeldraht**, zum einfachen Anbringen des Lademoduls. Mit dem **K80-Schleifpapier** werden nach dem Verlöten die gekürzten Pins geschliffen, damit Nokolino nicht piekst.  
 
+### Taster, Kappen, Schrauben
+
+![Taster](http://www.nikolairadke.de/Nokolino/taster.jpg)
+
+Auf die vier Taster wird die obere Platine geschraubt und so mit der unteren Platine verbunden. Dazu dienen die vier **M2-6mm Schrauben**. Trickreich sind die **Aufsteckkappen**: Sie sitzen fest auf den Tastern und haben oben ein M2-Gewinde. Sowas gibt es nicht zu kaufen und stammt aus dem heimischen **3D-Drucker**. Auf diese Weise lässt sich dennoch Nokolino öffnen. Kein Kleben, kein Löten. Toll, was?  
+
 
 
 
