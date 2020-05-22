@@ -30,6 +30,31 @@ Damit Nokolino sprechen kann, verrichtet ein **JQ8400FL-10p** Modul im Inneren e
   
 Auf dem Modul ist das **Nokolino-Sprachset** vorinstalliert. Optional kann auch das **Nokolina-Sprachset** oder gar ein eigenes aufgespielt werden.  
 
+### Lautsprecher
+  
+![Lautsprecher](http://www.nikolairadke.de/Nokolino/lautsprecher.png)
+
+Damit Nokolino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm** Lautsprecher verwendet. Er hat für seine geringen Maße von **20x40x7,5mm** einen erstaunlich satten Klang, Bauform und Tiefe machen den Einbau in die obere Platine des Nokolinos besonders einfach und platzsparend.  
+  
+### Akku  
+  
+![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino_2/akku.png)  
+  
+Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und 1000mAh, damit sollte NOKOlino etwa **60 Stunden** ohne Stromnetz überstehen. Der verwendete Akku hat die Maße 48x30x9mm und verfügt über einen Überlastungsschutz. Zu haben ist er ab etwa **5€**. Es können auch andere Akkus verwendet werden, sie sollten nur nicht größer als 6x5 cm sein, um unter die Hauptplatine zu passen.    
+  
+### Lademodul TP4056-Protect  
+
+![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino_2/lademodul.png)  
+  
+Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**. Im Gegensatz zu NOKOs TP4056 hat dieses Modul einen Entladeschutz, der bei NOKO durch den Step-Up gewährleistet wird. Dieses Modul kostet aber ähnlich viel bzw. wenig. Es ist ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
+  
+### Micro-USB-Buchse
+  
+![NOKOlino Ladebuchse](http://www.nikolairadke.de/NOKOlino_2/usb_buchse.png)  
+  
+Über diese Buchse wird NOKOlino aufgeladen. Die beiden Löcher dienen zur Zugentlastung der Anschlusskabel. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann NOKOlinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Ab etwa **1€** ist sie zu haben.     
+  
+
 
 
 
