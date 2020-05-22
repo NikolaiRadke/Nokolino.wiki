@@ -68,6 +68,10 @@ Geladen wird Nokolinos Akku über dieses Modul mit **5V, 1A**. Es einen integrie
 
 Auf die vier **Taster** wird die obere Platine geschraubt und so mit der unteren Platine verbunden. Dazu dienen die vier **M2-6mm Schrauben**. Trickreich sind die **Aufsteckkappen**: Sie sitzen fest auf den Tastern und haben oben ein M2-Gewinde. Sowas gibt es nicht zu kaufen und stammt aus dem heimischen **3D-Drucker**. Auf diese Weise lässt sich dennoch Nokolino öffnen. Kein Kleben, kein Löten. Toll, was?  
 
+### Kram
 
+![Kram](http://www.nikolairadke.de/Nokolino/kram.jpg)  
+  
+Vier **M2-8mm Schrauben** mit dazugehörigen **Muttern** halten den Lautsprecher an der oberen Platine. Der **Sockel** sorgt dafür, dass der ATtiny herausgenommen werden kann, um ihn ggf. neu zu programmieren. Die beiden **Winkelpins** dienen als Anschluss für den Akku und der **lötfreie USB-Stecker** kommt in das MP3-Modul, damit Nokolino jederzeit ein neues Sprachset bekommen kann.  
 
 
