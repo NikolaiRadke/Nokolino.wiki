@@ -1,6 +1,8 @@
 # Bausatz
 
 Jetzt ist Beschehrung! Was ist denn da alles drin? Eine Tüte Elektronikkram, eine Tüte Füllwatte, zwei Stoffe, zwei Stücke Filz und ein bisschen Garn. Das ist alles? Wie soll das zu einem schrecklichen Monster werden?  
+
+**Hinweis:** Das Orange des Hüllenstoffes ist nur ein Beispiel. Momentan wird ein Türkis verwendet.
   
 ![Bausatz](http://www.nikolairadke.de/Nokolino/bausatz1.jpg)  
 
