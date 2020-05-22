@@ -37,5 +37,5 @@ Ja! Es gibt noch einige optionale Features, die im entsprechenden [Kapitel](Opti
 * Nokolino mit Fototransistor    
 * Nokolino kabellos  
   
-### Weiter geht's
+## Weiter geht's
 Genau. Weiter geht es mit der Beschreibung des [Bausatzes](Nokolino-Bausatz).
