@@ -15,6 +15,14 @@ Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierig
 ### Voraussetzungen  
 Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der Hülle ca. **noch eine Stunde**. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine (oder ausdauernde Hände) und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Im Bausatz befindet sich **sämtliches Material**, was zum Bau benötigt wird. Der Microcontroller **ATtiny** ist vorprogrammiert und das MP3-Modul bereits mit dem **Nokolino-Sprachset** versehen. Es kann also sofort losgehen!  
   
+Eine Kleinigkeit wäre da doch: Zum Aufladen benötigt Nokolino ein handelsübliches Handyladegerät mit **Micro-USB-Anschluss**. Da diese Ladegeräte in 99% aller Haushalte zu finden sind, ist es hier nicht dabei. Wer keines zuhause hat, kann sich aber für sehr wenig Geld überall eins kaufen.  
+
+Zum Zusammenbau braucht es natürlich Werkzeug. Je nach Bausatz is schon welches enthalten. Benötigt wird:
+* **Lötkolben** zum Auflöten der Komponenten und Kabel.  
+* **Lötzinn** zum - richtig - Löten. Gutes Lot ist täglich Brot. Boah, ist der Reim schlecht.    
+* **Zange** zum Abisolieren und Schneiden der Kabel sowie zum Kürzen der Pins.  
+* **Multimeter** zum testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.  
+  
 ### Über dieses Wiki
 In diesem Wiki - so heißen die Anleitungen auf GitHub - soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen Nokolino gelangt. Zunächst wird der Bau des technischen Innenlebens erklärt, dann folgt die monströse Flauschhülle. Anschließend wird beschrieben, wie Nokolino mit einer anderen Programmierung oder einem anderen Sprachset versehen werden kann. Wer seinen Nokolino also etwas individueller möchte, sollte mit diesen Kapiteln beginnen.
 
