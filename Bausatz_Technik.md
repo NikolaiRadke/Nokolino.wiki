@@ -10,6 +10,8 @@ Zunächst werden alle Bauteile vorgestellt, die in der Tüte stecken, um sie dan
 
 ![Platinen](http://www.nikolairadke.de/Nokolino/platinen.jpg)
 
+Die Grundlage und Nokolinos Skelett. Auf die **linke Platine** werden die Bauteile verlötet und Kabel befestig. An die Unterseite wird der Akku angebracht. Die **rechte Platine** dient als großer Druckknopf und gleichtzeitig als Halterung für den Lautsprecher. 
+
 ### ATtiny85  
   
 ![ATtiny](http://www.nikolairadke.de/Nokolino/attiny.png)  
