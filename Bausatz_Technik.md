@@ -46,9 +46,9 @@ Um Kurzschlüsse zu vermeiden hat er eine eigene Tüte.
   
 ### Lademodul TP4056-Protect  
 
-![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino_2/lademodul.png)  
+![Lademodul](http://www.nikolairadke.de/Nokolino/lademodul.png)  
   
-Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**. Im Gegensatz zu NOKOs TP4056 hat dieses Modul einen Entladeschutz, der bei NOKO durch den Step-Up gewährleistet wird. Dieses Modul kostet aber ähnlich viel bzw. wenig. Es ist ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
+Geladen wird Nokolinos Akku über dieses Modul mit **5V, 1A**. Es einen integrierten Entladeschutz, Sicherheit wird bei Nokolino groß geschrieben, schließlich soll das Monster gefährlich sein und nicht der Akku.    
   
 ### Micro-USB-Buchse
   
