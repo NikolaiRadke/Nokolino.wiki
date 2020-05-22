@@ -12,7 +12,8 @@
 
 [ATtiny programmieren](Attiny_programmieren)  
 [Sprachset aufspielen](Sprachset)  
- 
+[Optionale Features](Optional)  
+  
 [Teil 1: Platinen](1_NOKOlino_Platine)  
 [Teil 2: Stromversorgung](2_NOKOlino_Stromversorgung)  
 [Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
