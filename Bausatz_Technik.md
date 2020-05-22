@@ -52,9 +52,9 @@ Geladen wird Nokolinos Akku über dieses Modul mit **5V, 1A**. Es einen integrie
   
 ### Micro-USB-Buchse
   
-![NOKOlino Ladebuchse](http://www.nikolairadke.de/NOKOlino_2/usb_buchse.png)  
+![Ladebuchse](http://www.nikolairadke.de/Nokolino/usbport.jpg)  
   
-Über diese Buchse wird NOKOlino aufgeladen. Die beiden Löcher dienen zur Zugentlastung der Anschlusskabel. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann NOKOlinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Ab etwa **1€** ist sie zu haben.     
+Über diese Buchse wird Nokolino aufgeladen. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann Nokolinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Wird Nokolino an einen Computer angeschlossen, kann ein neues Sprachset aufgespielt werden.
   
 
 
