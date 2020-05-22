@@ -11,12 +11,7 @@
 [Bauanleitung Technik](Bauanleitung_Technik) 
 
 [ATtiny programmieren](Attiny_programmieren)  
-
-[Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
-
-
 [MP3s aufspielen](MP3s-aufspielen)  
-[Bauanleitung Prototyp](Prototyp)  
  
 [Teil 1: Platinen](1_NOKOlino_Platine)  
 [Teil 2: Stromversorgung](2_NOKOlino_Stromversorgung)  
