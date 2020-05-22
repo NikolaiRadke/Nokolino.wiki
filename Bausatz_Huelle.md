@@ -21,4 +21,4 @@ Damit wird der Mund gestickt und Augen, Nase und andere Monstermerkmale aufgenä
   
 ## Weiter
 
-Damit ist der Bausatz komplett. Lötkolben heißgemacht und [los geht es](Bauanleitung_Technik)!
+Damit ist der Bausatz komplett. Und [los geht es](Bauanleitung_Technik)!
