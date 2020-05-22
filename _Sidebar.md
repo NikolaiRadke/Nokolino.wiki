@@ -5,7 +5,7 @@
 [Home](Home)  
 [Was kann Nokolino?](Was-kann-Nokolino)  
 [Anleitung](Anleitung)  
-[Bausatz](Nokolino-Bausatz)  
+[Der Bausatz](Nokolino-Bausatz)  
 [Bausatz Technik](Bausatz_Technik)  
 [Bausatz Hülle](Bausatz_Huelle)
 
