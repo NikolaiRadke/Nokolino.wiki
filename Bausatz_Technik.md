@@ -74,4 +74,10 @@ Auf die vier **Taster** wird die obere Platine geschraubt und so mit der unteren
   
 Vier **M2-8mm Schrauben** mit dazugehörigen **Muttern** halten den Lautsprecher an der oberen Platine. Der **Sockel** sorgt dafür, dass der ATtiny herausgenommen werden kann, um ihn ggf. neu zu programmieren. Die beiden **Winkelpins** dienen als Anschluss für den Akku und der **lötfreie USB-Stecker** kommt in das MP3-Modul, damit Nokolino jederzeit ein neues Sprachset bekommen kann. Der Stecker hat eine eigene Tüte, damit er den Transport gut übersteht.    
 
+### Noch mehr Kram  
+  
+![Mehr Kram](http://www.nikolairadke.de/Nokolino/mehrkram.jpg)  
+  
+Mit dem **Klebepad** wird der Akku an der unteren Platine befestigt. Gleichzeitig schützt es den Akku vor pieksenden Pins. Die **Acryllbandstreifen** werden links und rechts neben den Akku geklebt, damit man später von den Pins der Taster nichts mehr spürt. Der **Kabelbinder** sorgt auf der Platine für Ordnung im Kabelsalat und dient der Zugentlastung. Das Stück **Schrumpfschlauch** schützt die Kabel am USB-Port. Wer keinen Heißliftfön hat, nimmt einfach Isolierband. Oder Tesafilm. 
+
 
