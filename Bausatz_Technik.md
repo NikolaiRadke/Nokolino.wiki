@@ -56,6 +56,11 @@ Geladen wird Nokolinos Akku über dieses Modul mit **5V, 1A**. Es einen integrie
   
 Über diese Buchse wird Nokolino aufgeladen. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann Nokolinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Wird Nokolino an einen Computer angeschlossen, kann ein neues Sprachset aufgespielt werden.
   
+### Kabelsalat im Dialog mit Schleifpapier
+  
+![Kabel und Schleifpapier](http://www.nikolairadke.de/Nokolino/kabel.jpg)
+
+4x1m **Litze** mit 0,14mm² Querschnitt in vier frischen Farben. Genug für Nokolino und eigene Projekte. Dazu 20cm **Klingeldraht**, zum einfachen Anbringen des Lademoduls. Mit dem **K80-Schleifpapier** werden nach dem Verlöten die gekürzten Pins geschliffen, damit Nokolino nicht piekst.  
 
 
 
