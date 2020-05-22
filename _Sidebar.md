@@ -7,6 +7,7 @@
 [Anleitung](Anleitung)  
 [Bausatz](Nokolino-Bausatz)  
 [Bausatz Technik](Bausatz_Technik)  
+[Bausatz Hülle](Bausatz_Huelle)
 
 [ATtiny programmieren](Attiny_programmieren)  
 
