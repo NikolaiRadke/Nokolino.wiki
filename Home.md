@@ -42,9 +42,10 @@ In diesem Wiki - so heißen die Anleitungen auf GitHub - soll Schritt für Schri
 [Home](Home)  
 [Was kann Nokolino?](Was-kann-Nokolino)  
 [Anleitung](Anleitung)  
-[Bausatz](Nokolino-Bausatz)  
+[Der Bausatz](Nokolino-Bausatz)  
 [Bausatz Technik](Bausatz_Technik) 
-
+[Bausatz Hülle](Bausatz_Huelle)  
+  
 [Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
 [Benötigtes Material](NOKOlinos-Material)  
 [Einkaufsliste](Einkaufsliste)  
