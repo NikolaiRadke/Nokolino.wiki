@@ -4,10 +4,10 @@ Damit das kantige Innere zu einem echten Monster wird, braucht es eine Hülle. N
 
 ![Nähsachen](http://www.nikolairadke.de/Nokolino/nokolino_huelle.jpg)
 
-**Fleecestoff** 
+**Fleecestoff**  
 Die kuschelige Hülle. Hier wird das Schnittmuster aufgesteckt und der Stoff ausgeschnitten. Wer mag, kann Nokolino aber auch ganz anders bauen.  
 
-**Microfleece**  
+**Microfleece**   
 In diesen Stoff wird das Innenleben eingenäht, um es for der Füllwatte zu schützen und stabil zu halten.  
   
 **Füllwatte**  
