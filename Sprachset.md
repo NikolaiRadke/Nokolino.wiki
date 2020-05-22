@@ -7,4 +7,12 @@ Nokolino ist vielseitig. Mit einem neuen Sprachset wird aus ihm eine Nokolina. O
 Bisher gibt es zwei. **Nokolino** und **Nokolina**. Weitere sollen folgen. Beide wurden von professionellen Schauspielkollegen eingesprochen. Nokolino ist auf dem MP3-Modul vorinstalliert. Gesprochen hat ihn **Carsten Caniglia**. Nokolina bekam von **Norma Anthes** ihre Stimme.  
 
 ![Carsten](http://www.nikolairadke.de/Nokolino/carsten.jpg)![Norma](http://www.nikolairadke.de/Nokolino/norma.jpg)  
-[Agentur Catsten](https://neidig.org/carsten-caniglia) | [Homepage Norma](http://www.norma-anthes.de/)  
+[Agentur Carsten](https://neidig.org/carsten-caniglia) | [Homepage Norma](http://www.norma-anthes.de/)  
+  
+Weitere Sprachsets sind in Planung. Wer ein individuelles Sprachset haben möchte, kann ein professionell erstelltes bekommen. Die Kosten liegen bei 200€.  
+  
+## Wie erstelle ich ein eigenes Sprachset?  
+  
+Die Sets bestehen aus **164** Dateien. **40** Lacher für die Taste, **123** allgemeine Pöbelleien und ein **Piep**, das kommt, wenn Nokolino eingeschaltet wird oder die Batterie zur Neige geht. Wer nun eigene erstellen will, kann entweder diese 164 Dateien selber erzeugen oder aber vor dem Zusammenbau die Programmierung, wie im vorherigen [Kapitel](Attiny_programmieren) beschrieben, anpassen.  
+  
+Alle zusammen sollten nicht mehr als **4 Megabyte**
