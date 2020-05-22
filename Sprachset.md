@@ -13,6 +13,6 @@ Weitere Sprachsets sind in Planung. Wer ein individuelles Sprachset haben möcht
   
 ## Wie erstelle ich ein eigenes Sprachset?  
   
-Die Sets bestehen aus **164** Dateien. **40** Lacher für die Taste, **123** allgemeine Pöbelleien und ein **Piep**, das kommt, wenn Nokolino eingeschaltet wird oder die Batterie zur Neige geht. Wer nun eigene erstellen will, kann entweder diese 164 Dateien selber erzeugen oder aber vor dem Zusammenbau die Programmierung, wie im vorherigen [Kapitel](Attiny_programmieren) beschrieben, anpassen.  
+Die Sets bestehen aus **164** Dateien. **40** Lacher für die Taste, **123** allgemeine Pöbelleien und ein **Piep**, das kommt, wenn Nokolino eingeschaltet wird oder die Batterie zur Neige geht. Wer nun eigene erstellen will, kann entweder diese 164 Dateien selber erzeugen oder aber vor dem Zusammenbau die **Programmierung**, wie im vorherigen [Kapitel](Attiny_programmieren) beschrieben, anpassen.  
   
-Alle zusammen sollten nicht mehr als **4 Megabyte**
+Die Dateien müssen im **MP3-Format** vorliegen. Alle zusammen sollten nicht mehr als **4 Megabyte** groß sein, denn mehr passt nicht auf den Speicher im JQ8400-Modul.
