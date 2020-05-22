@@ -21,6 +21,12 @@ Ein Microcontroller aus dem Hause ATMEL, eng verwandt mit den **Arduinos**: Eben
 Der ATtiny ist bereits mit einem **Bootloader** und mit der **Nokolino-Software** versehen, er muss also nicht programmiert werden. Es sind keine Programmierkenntnisse nötig. 
 
 Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann dies gerne (auf eigene Gefahr!) tun. Die Kompilierung der Nokolino-Software und das Flashen wird ausführlich auch für Programmierunkundige beschrieben im späteren Kapitel [ATtiny programmieren](Attiny_programmieren) beschrieben.  
+  
+### MP3-Modul JQ8400
+  
+![JQ8400](http://www.nikolairadke.de/Nokolino/jq8400.jpg)
+
+
 
 
 
