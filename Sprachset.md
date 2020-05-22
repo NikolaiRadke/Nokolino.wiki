@@ -25,9 +25,9 @@ Die Dateien müssen im **MP3-Format** vorliegen. Alle zusammen sollten nicht meh
   
 Über USB. Vor dem Zusammenbau kann das JQ8500-Modul mit Hilfe eines **Micro-USB-Kabels** direkt mit dem Computer verbunden werden, später, sofern der mitgelieferte USB-Stecker verwendet wird, geht dies über Nokolinos USB-Port. Wie bei einem USB-Stick öffnet sich ein Fenster und zeigt alle 164 Dateien an. Diese müssen zunächst **gelöscht** werden. Anschließend kann das neue Sprachset, aber ohne Verzeichnis, nur die reinen MP3-Dateien, kopiert werden. Dabei ist die **Reihenfolge** entscheidend, 001.mp3 sollte zuerst kopiert werden, anschließend 002.mp3 usw. 
 
-Mit **Linux** und **Mac** geht das problemlos, einfach **alle Dateien markieren** und in das Fenster schieben. Bei **Windows** sieht das aber leider ganz anders aus, denn Windows hat ganz eigene Vorstellungen einer Reihenfolge, trotz eindeutiger Namensgebung. Die Dateien können entweder einzeln hinüber kopiert werden, was bei 164 MP3s herrlich beknackt ist, oder einfach ein Programm verwendet werden, was die korrekte Reihenfolge beachtet, z.B. [Smartcopytool](https://sourceforge.net/projects/smartcopytool). Das wurde erfolgreich getestet.  
+Mit **Linux** und **Mac** geht das problemlos, einfach **alle Dateien markieren** und in das Fenster schieben. Bei **Windows** sieht das aber leider ganz anders aus, denn Windows hat ganz eigene Vorstellungen einer Reihenfolge, trotz eindeutiger Namensgebung. Die Dateien können entweder einzeln hinüber kopiert werden, was bei 164 MP3s herrlich beknackt ist, oder einfach ein Programm verwendet werden, was die korrekte Reihenfolge beachtet, z.B. [SmartCopyTool](https://sourceforge.net/projects/smartcopytool). Das wurde erfolgreich getestet.  
   
-Das Aufspielen eines neuen Sprachsets wird auch in der [Anleitung](beschrieben).  
+Das Aufspielen eines neuen Sprachsets wird auch in der [Anleitung](Anleitung) beschrieben.  
   
 ## Weiter
   
