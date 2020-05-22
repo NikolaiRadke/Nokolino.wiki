@@ -1,4 +1,4 @@
-# Der ATtiny
+# ATtiny programmieren
 
 Nokolinos Hirn, ein **ATtiny85** oder der (unwesentlich) preisgünstigere **ATtiny45**, muss natürlich mit vorher mit der Software beschrieben werden. Das ist bereits geschehen. Wer das gerne selber probieren oder ein paar Einstellungen verändern möchte, ist in diesem Kapitel an der richtigen Stelle.  
   
