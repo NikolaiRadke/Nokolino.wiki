@@ -24,7 +24,7 @@ Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann d
   
 ### MP3-Modul JQ8400
   
-![JQ8400](http://www.nikolairadke.de/Nokolino/jq8400.jpg)
+![JQ8400](http://www.nikolairadke.de/Nokolino/jq84001.jpg)
 
 Damit Nokolino sprechen kann, verrichtet ein **JQ8400FL-10p** Modul im Inneren eifrig seinen Dienst. Es verfügt über einen **32 MBit**, also **4 MB** großen Speicher, genug für **163** Sprachdateien. Auf dem Modul ist zudem ein Verstärker integriert und es hat einen effizienten Stromsparmodus.
   
