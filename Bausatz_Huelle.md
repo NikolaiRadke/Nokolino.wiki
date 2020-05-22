@@ -23,3 +23,7 @@ Aus den Filzstücken werden Nase, Augen, Zähne und was immer beliebt modelliert
 ### Stickgarn  
   
 Damit wird der Mund gestickt und Augen, Nase und andere Monstermerkmale aufgenäht.  
+
+## Weiter
+
+Damit ist der Bausatz komplett. Lötkolben heißgemacht und [los geht es](Bauanleitung_Technik)!
