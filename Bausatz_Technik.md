@@ -6,6 +6,10 @@ Zunächst werden alle Bauteile vorgestellt, die in der Tüte stecken, um sie dan
 
 *Fotos: Nikolai Radke*
 
+### Platinen
+
+![Platinen](http://www.nikolairadke.de/Nokolino/platinen.jpg)
+
 ### ATtiny85  
   
 ![ATtiny](http://www.nikolairadke.de/Nokolino/attiny.png)  
@@ -15,4 +19,6 @@ Ein Microcontroller aus dem Hause ATMEL, eng verwandt mit den **Arduinos**: Eben
 Der ATtiny ist bereits mit einem **Bootloader** und mit der **Nokolino-Software** versehen, er muss also nicht programmiert werden. Es sind keine Programmierkenntnisse nötig. 
 
 Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann dies gerne (auf eigene Gefahr!) tun. Die Kompilierung der Nokolino-Software und das Flashen wird ausführlich auch für Programmierunkundige beschrieben im späteren Kapitel [ATtiny programmieren](Attiny_programmieren) beschrieben.  
+
+
 
