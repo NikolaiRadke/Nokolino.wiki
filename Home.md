@@ -35,8 +35,10 @@ Für Nokolinos Monsterhülle braucht es ebenfalls einige Dinge:
 * **Nähmaschine** oder alternativ fleißige Hände.    
   
 ### Über dieses Wiki
-In diesem Wiki - so heißen die Anleitungen auf GitHub - soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen Nokolino gelangt. Zunächst wird der Bau des technischen Innenlebens erklärt, dann folgt die monströse Flauschhülle. Anschließend wird beschrieben, wie Nokolino mit einer anderen Programmierung oder einem anderen Sprachset versehen werden kann. Wer seinen Nokolino also etwas individueller möchte, sollte mit diesen Kapiteln beginnen.
-
+In diesem Wiki - so heißen die Anleitungen auf GitHub - soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen Nokolino gelangt. Zunächst wird der Bau des technischen Innenlebens erklärt, dann folgt die monströse Flauschhülle. Anschließend wird beschrieben, wie Nokolino mit einer anderen Programmierung oder einem anderen Sprachset versehen werden kann. Wer seinen Nokolino also etwas individueller möchte, sollte mit diesen Kapiteln beginnen.  
+  
+Alle anderen [starten hier](Was-kann-Nokolino).  
+  
 ## Inhalt
 
 [Home](Home)  
