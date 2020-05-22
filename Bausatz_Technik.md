@@ -107,6 +107,6 @@ Folgende Dinge sollten sich in der rosa Bausatztüte befinden:
 
 Die rosa Tüte nicht wegschmeißen, die ist antistatisch und eigenet sich gut zum Transport von elektronischen Bauteilen. Warum ist sie rosa? Ganz einfach. Es gibt sie nicht in weiß.  
 
-### Weiter  
+## Weiter  
   
 Damit ist der elektronische Teil des Bausatzes vorgestellt. Nun werden die [Nähsachen vorgestellt](Bausatz_Huelle).
