@@ -26,6 +26,9 @@ Wer sich dafür interessiert oder ein paar Änderungen vornehmen möchte, kann d
   
 ![JQ8400](http://www.nikolairadke.de/Nokolino/jq8400.jpg)
 
+Damit Nokolino sprechen kann, verrichtet ein **JQ8400FL-10p** Modul im Inneren eifrig seinen Dienst. Es verfügt über einen **32 MBit**, also **4 MB** großen Speicher, genug für **163** Sprachdateien. Auf dem Modul ist zudem ein Verstärker integriert und es hat einen effizienten Stromsparmodus.
+  
+Auf dem Modul ist das **Nokolino-Sprachset** vorinstalliert. Optional kann auch das **Nokolina-Sprachset** oder gar ein eigenes aufgespielt werden.  
 
 
 
