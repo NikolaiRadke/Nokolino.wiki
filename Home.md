@@ -2,7 +2,7 @@
 
 Das ist die Bauanleitung für Nokolino aus dem **Bausatz**. Wer Handarbeit vorzieht, sollte zum alten [Nokolino](https://github.com/NikolaiRadke/Nokolino_diy/wiki) wechseln.  
 
-Stand: 21.05.2020 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino/wiki/Neues-im-Wiki)   
+Stand: 23.05.2020 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino/wiki/Neues-im-Wiki)   
   
 # Erschaffe ein Monster!
 
@@ -45,7 +45,7 @@ Alle anderen [starten hier](Was-kann-Nokolino).
 [Was kann Nokolino?](Was-kann-Nokolino)  
 [Anleitung](Anleitung)  
 [Der Bausatz](Nokolino-Bausatz)  
-[Bausatz Technik](Bausatz_Technik) 
+[Bausatz Technik](Bausatz_Technik)  
 [Bausatz Hülle](Bausatz_Huelle)  
 [Bauanleitung Technik](Bauanleitung_Technik)  
   
