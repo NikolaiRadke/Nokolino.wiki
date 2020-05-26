@@ -10,6 +10,8 @@ Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** a
 Beim **Lademodul** fehlen jedoch die Beinchen: Entweder können hier Pins einer Stiftleiste verwendet werden, oder einfach etwas Draht durchgeführt und oben und unten angelötet und dann gekürzt werden. Alternativ kann auch das Modul mit Lötzinn direkt angelötet werden. Um das Auflöten zu erleichtern, kann das Modul mit ein bisschen **Montageband** fixiert werden.  
   
 Das **MP3-Modul** hat nur auf einer Seite Pins und somit stark Schlagseite. Hier kann einfach das **Klebepad** zwischen Modul und Platine geklemmt und nach dem Einlöten rausgezogen werden.   
+
+Beim **Sockel** auf die Kerbe achten!  
   
 **Vier Kabel** für **USB+**, **USB-** und den **Schalter** werden, großzügig bemessen, an die entsprechenden Anschlüsse gelötet und nach unten geführt. 
 
