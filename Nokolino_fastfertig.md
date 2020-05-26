@@ -33,4 +33,8 @@ Der **Akku** wird mit dem **Klebepad** versehen und auf die Rückseite geklebt. 
 ![Akku aufkleben](http://www.nikolairadke.de/Nokolino/akku_aufkleben.jpg)  
   
 Links und rechts neben dem Akku liegen noch die Pins der Taster unschön frei. Die beiden Streifen **Acrylband** kommen genau hier rüber und sorgen dafür, dass sie später nicht spürbar sind.  
+    
+## Und zuklappen!  
+  
+Damit aus dem innenleben ein attraktiver, platzsparender Technik-Burger wird, kommen zum Abschluss die 3D-gedruckten **Tasterkappen** auf die Taster. Sollten sie ein bisschen zu viel Spiel haben - manche Taster variieren im Durchmesser leicht (tatsächlich die Taster, nicht die Kappen!) - Können sie leicht mit der Zange etwas zusammengegrückt werden.  
   
