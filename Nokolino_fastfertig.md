@@ -37,4 +37,10 @@ Links und rechts neben dem Akku liegen noch die Pins der Taster unschön frei. D
 ## Und zuklappen!  
   
 Damit aus dem innenleben ein attraktiver, platzsparender Technik-Burger wird, kommen zum Abschluss die 3D-gedruckten **Tasterkappen** auf die Taster. Sollten sie ein bisschen zu viel Spiel haben - manche Taster variieren im Durchmesser leicht (tatsächlich die Taster, nicht die Kappen!) - Können sie leicht mit der Zange etwas zusammengegrückt werden.  
+
+Zu guter Letzt wird die obere Platine aufgelegt, dabei darauf achten, dass die Kabel ordentlich geführt werden, und die Platine mit den **M2 6mm-Schrauben** in die Taster geschraubt.  
+  
+Der Clou ist - dank der Kappen kann des Innenleben wieder aufgeklappt werden, sollte mal etwas kaputt gehen. Nachhaltig gedacht, nicht wahr?  
+
+
   
