@@ -21,7 +21,7 @@ Bei den **Tastern** darauf achten, dass sie schön gerade sitzen, damit die ober
   
 Der **Lautsprecher** wird nun mithilfe der (längeren) **M2 8mm-Schrauben** und den **Muttern** an die **obere Platine** geschraubt und mit der **Hauptplatine** an **+** und **-** verbunden. *Moment mal!* Es gibt doch bei Mono gar kein Plus und Minus. Das ist richtig, aber die Beschriftung spart Rückfragen.     
   
-![NOKOlino Platinen](http://www.nikolairadke.de/Nokolinio/bau_platinen.png)  
+![NPlatinen](http://www.nikolairadke.de/Nokolinio/bau_platinen.jpg)  
 
  Anschließend werden auf der Rückseite die Lötpins mit einem Seitenschneider gekürzt und mit **Schmirgelpapier** etwas geschliffen, damit keine Spitzen unnötig Platz zwischen **Akku** und Platine wegnehmen oder sich später durch die Hülle bohren.  
   
@@ -30,4 +30,4 @@ Der **Lautsprecher** wird nun mithilfe der (längeren) **M2 8mm-Schrauben** und 
 Richtig, neben dem MP3-Modul ist ein Platzhalter für einen *220kOhm-Widerstand**. Und unterhalb der Schalter-Lötstellen sind zwei weitere Pads fir **VCC** und **GND**. Diese stellen sind für den **optionalen Lichtsensor** vorgesehen und können getrost ignoriert werden. Das gleiche gilt auch für die beisen Lötstellen **SFH300** an der **oberen Platine**. Wer Nokolino mit einem Fotosensor ausstatten möchte, schaut in Kapitel [Optionale Features](Optional) vorbei.  
   
 ## Und weiter
-Nun soll NOKOlino nun eine eigene Spannungsversorgung bekommen. Das passiert in [Teil 2: Stomversorgung](2_NOKOlino_Stromversorgung).
+Nun soll Nokolino nun eine eigene Spannungsversorgung bekommen. Das passiert in [Teil 2: Stomversorgung](Nokolino_Stromversorgung).
