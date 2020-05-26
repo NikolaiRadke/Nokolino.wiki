@@ -12,6 +12,15 @@ Zunächst werden zwei kurze **Drahtleitungen** an die Anschlüsse vor dem MP3-Mo
 
 **Achtung:** Nicht auf den grauen Verschluss drücken! Wenn es doch passiert kann er wieder mit einer Nähnadel etwas fummelig geöffnet werden.
   
-Die Drähte werden oben in die beiden **mittleren** Anschlüsse des Steckers gesteckt. Dann wird der Verschluss zugeschnappt. Warum Draht? Liste ist zu feinadrig. Damit können leicht Adern in ein
+![USB verbinden](http://www.nikolairadke.de/Nokolino/usb_verbinden.jpg)
+  
+Die Drähte werden oben in die beiden **mittleren** Anschlüsse des Steckers gesteckt. Dann wird der Verschluss zugeschnappt und die Drähte rechts und links vorischtig zur Seite gebogen. Warum Draht? Liste ist zu feinadrig. Damit können leicht Adern in ein den falschen Anschluss geraten und kurzschlüsse verursachen.  
+  
+Das ist vielleicht nicht die eleganteste Lösung, aber sie funktioniert prima. Wer das testen möchte, muss Nokolinos UBS-Port mit einem Computer verbinden, den Akku anstecken und einschalten. Anstelle des **Piep** sollte sich ein Fenster mit den 164 Sprachdateien auf dem Modul öffnen.  
+  
+### Vierter Taster  
+  
+Nicht vergessen, ein vierter Taster liegt ja noch rum. Anlöten, Pins kürzen, fertig ist die Laube.  
+  
 
 Der **Akku** selbst wird mit dem Klebepad versehen und auf die Rückseite geklebt. Daher müssen die Pins dort gekürzt werden. Es ist wichtig, dass der Akku **auf keinen Fall von den Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! 
