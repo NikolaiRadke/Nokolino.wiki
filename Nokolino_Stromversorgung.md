@@ -12,7 +12,7 @@ Nun kann die Verkabelung mit dem breiten, schwarzen **Schrumpfschlauch** geschü
   
 ### Schalter
 
-Beide **On/Off-Kabel** werden so weit gekürzt, dass sie in die rechte Pfote des Monsters reichen, lieber etwas mehr. mit dem **Schalter** verbunden, welches Kabel an welcher Seite liegt, ist dabei unwichtig. Die Kabel sollten am äußeren Ende anbegracht werden. Liegen sie zu weit innen, zersört die Hitze des Lötkolbens den Schalter. Danach werden die beiden Arme umgebogen.
+Beide **On/Off-Kabel** werden so weit gekürzt, dass sie in die **rechte Pfote** des Monsters reichen, lieber etwas mehr, dann mit dem **Schalter** verbunden, welches Kabel an welcher Seite liegt, ist dabei unwichtig. Die Kabel sollten am äußeren Ende anbegracht werden. Liegen sie zu weit innen, zersört die Hitze des Lötkolbens den Schalter. Danach werden die beiden Arme umgebogen.
   
 ![Schalter](http://www.nikolairadke.de/Nokolino/schalter.jpg)  
  
