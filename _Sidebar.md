@@ -11,14 +11,12 @@
 [Bauanleitung Technik](Bauanleitung_Technik)  
 [Teil 1: Platinen](Nokolino_Platinen)  
 [Teil 2: Stromversorgung](Nokolino_Stromversorgung)  
+[Teil 3: Abschließende Arbeiten](Nokolino_fastfertig)  
   
 [ATtiny programmieren](Attiny_programmieren)  
 [Sprachset aufspielen](Sprachset)  
 [Optionale Features](Optional)  
   
-[Teil 1: Platinen](1_NOKOlino_Platine)  
-[Teil 2: Stromversorgung](2_NOKOlino_Stromversorgung)  
-[Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
 [Bauanleitung Monster](NOKOlino_Huelle)  
 [Fertig](Fertig)  
 [Optionale Features](Optional)  
