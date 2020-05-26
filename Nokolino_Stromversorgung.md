@@ -1,12 +1,11 @@
 # Teil 2: Stromversorgung  
   
-NOKOlino stillt seinen Hunger mit einem **1000mAh-Akku**, der über das **Lademodul** aufgeladen wird. Akku und Modul haben ensprechende Überlade- und Überlastungsschutzschaltungen und sind somit sicherer als jede günstige Powerbank, also keine Angst. Ein Step-Up, wie bei NOKO braucht NOKOlino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt NOKOlino etwa eine Stunde vorher, bei 3,5V, mit einem *Piep*.  
+Nokolino stillt seinen Hunger mit einem **1200mAh-Akku**, der über das **Lademodul** aufgeladen wird. Akku und Modul haben ensprechende Überlade- und Überlastungsschutzschaltungen und sind somit sicherer als jede günstige Powerbank, also keine Angst. Einen Step-Up, wie bei Noko, braucht Nokolino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt Nokolino etwa eine Stunde vorher, bei 3,5V, mit einem *Piep*.  
 
-### USB-Port und Schalter  
+### USB-Port
 
-Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der Schalter auf die Rückseite der USB-Platine mit dem **Klebstoff** geklebt werden. Mit gutem Zwei-Komponentenkleber hält das für immer, braucht aber auch 12 Stunden zum Aushärten. Mit schnellklebendem Zwei-Komponentenkleber dauert das ganze nur 20 Minuten, hält aber ähnlich gut. Eine Frage der verfügbaren Zeit. Aufpassen, dass kein Klebstoff in den Port und in den Schalter kommt! Dazu ist es hilfreich, einfach ein Micro-USB-Kabel einzustecken. Beim Fixieren für die Wartezeit darauf achten, dass der Schalter nicht gequetscht wird.    
+Dieser Anschluss wird Nokolinos Schnittstelle zur Außenwelt.
 
-![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino_2/schalter.png)  
 
 Die **Schalterkabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt und an den mittleren und einen der äußeren Pins gelötet am Schalter, je nach gewünschter Einschaltstellung. Die anderen Enden kommen an der Platine an die **On/Off**-Pins, welches Kabel wo liegt, ist dabei unwichtig. Anschließend werden noch **USB+** und **USB-** der Platine an, je nach Ausführung, **VIN** oder **VBUS** (was auch immer das bedeutet) und **GND** angelötet. 
 
