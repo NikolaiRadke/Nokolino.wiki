@@ -22,5 +22,13 @@ Das ist vielleicht nicht die eleganteste Lösung, aber sie funktioniert prima. W
   
 Nicht vergessen, ein vierter Taster liegt ja noch rum. Anlöten, Pins kürzen, fertig ist die Laube.  
   
-
-Der **Akku** selbst wird mit dem Klebepad versehen und auf die Rückseite geklebt. Daher müssen die Pins dort gekürzt werden. Es ist wichtig, dass der Akku **auf keinen Fall von den Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! 
+### Pins kürzen und schleifen  
+  
+Alle unteren Pins sollen nun mit der Zange gekürzt werden, natürlich nicht die beiden für den Akku-Anschluss, das wäre töricht. Schnipp Schnapp. Dann werden sie mit dem beigefügten **Schleifpapier** behandelt.  Sie sollen nicht verschwinden, sondern nur abgerundet werden.  
+  
+## Akku
+  
+Der **Akku** wird mit dem **Klebepad** versehen und auf die Rückseite geklebt. Darauf achten, dass die Anschlusskabel **links** hinausgeführt werden, die Beschriftung des Akkus sollte also zu sehen sein. Ui, passt genau drauf! Die andere Seite wird mit der Platine verklebt. Es ist wichtig, dass der Akku **auf keinen Fall von Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! Aber keine Angst, das Klebepad ist dick und schützt hervorragend. Das Kabel wird vorher angeschlossen und elegant daneben drapiert.  
+  
+Links und rechts neben dem Akku liegen noch die Pins der Taster unschön frei. Die beiden Streifen **Acrylband** kommen genau hier rüber und sorgen dafür, dass sie später nicht spürbar sind.  
+  
