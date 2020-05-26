@@ -13,7 +13,7 @@ Das **MP3-Modul** hat nur auf einer Seite Pins und somit stark Schlagseite. Hier
 
 Beim **Sockel** auf die Kerbe achten!  
   
-**Vier Kabel** für **USB+**, **USB-** und den **Schalter** werden, großzügig bemessen, an die entsprechenden Anschlüsse gelötet und nach unten geführt. 
+**Vier Kabel** für **USB+**, **USB-**, **D+** und **D-** sowie zweimal **On/Off** für den **Schalter** werden, großzügig bemessen, an die entsprechenden Anschlüsse gelötet und nach unten geführt. 
 
 Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch die beiden **Löcher** geführt, um die vier Kabel festzuhalten. Ein Seitenschneider stutzt den Schlingel zurecht.  
 
