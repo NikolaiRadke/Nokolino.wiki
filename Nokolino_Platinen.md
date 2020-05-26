@@ -21,7 +21,7 @@ Bei den **Tastern** darauf achten, dass sie schön gerade sitzen, damit die ober
   
 Der **Lautsprecher** wird nun mithilfe der (längeren) **M2 8mm-Schrauben** und den **Muttern** an die **obere Platine** geschraubt und mit der **Hauptplatine** an **+** und **-** verbunden. *Moment mal!* Es gibt doch bei Mono gar kein Plus und Minus. Das ist richtig, aber die Beschriftung spart Rückfragen.     
   
-![NOKOlino Platinen](http://www.nikolairadke.de/NOKOlino_2/platinen.png)  
+![NOKOlino Platinen](http://www.nikolairadke.de/Nokolinio/bau_platinen.png)  
 
  Anschließend werden auf der Rückseite die Lötpins mit einem Seitenschneider gekürzt und mit **Schmirgelpapier** etwas geschliffen, damit keine Spitzen unnötig Platz zwischen **Akku** und Platine wegnehmen oder sich später durch die Hülle bohren.  
   
