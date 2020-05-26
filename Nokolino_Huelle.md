@@ -6,8 +6,8 @@ Nokolions Aussenhaut ist eine kleinere Variante von Nokos Schnittmuster, der wie
   
 **1.** Nokolinos Innenleben mit dem beigen Microfleece umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet Nokolino unentwegt, was den kleinen Racker zu einem Alptraum machen würde. Das Microfleece neigt kaum zum Pilling und schützt das Innenleben. Außerdem sorgt es dafür, dass die Ecken und Kanten geschmeidig werden. Ja, er wird ein echter Handschmeicheler.      
   
-**2.** Schnittmuster [hier herunterladen](https://github.com/NikolaiRadke/Nokolino/master/schematics/Nokolino_Pattern.pdf) ausdrucken, dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausschneiden.  
-
+**2.** Schnittmuster ausschneiden. Wer keines (mehr) hat, kann es sich [hier herunterladen](https://github.com/NikolaiRadke/Nokolino/blob/master/schematics/Nokolino_Pattern.pdf), dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausdrucken.  
+  
 **3.** Schnittmuster mit **1 cm** Nahtzugabe zweimal zuschneiden, dabei beachten, dass manche Stoffe eine Vorder- und eine Rückseite haben. Innenleben und Zuschnitt sollten nun (abgesehen vielleicht von der Farbe) etwa so aussehen:   
    
 ![NOKOlino Hülle](http://www.nikolairadke.de/NOKOlino_2/nokolino_huelle.png)    
