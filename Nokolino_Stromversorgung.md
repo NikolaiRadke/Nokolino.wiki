@@ -8,8 +8,10 @@ Dieser Anschluss wird Nokolinos Schnittstelle zur Außenwelt.
 
 
 Die **Schalterkabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt und an den mittleren und einen der äußeren Pins gelötet am Schalter, je nach gewünschter Einschaltstellung. Die anderen Enden kommen an der Platine an die **On/Off**-Pins, welches Kabel wo liegt, ist dabei unwichtig. Anschließend werden noch **USB+** und **USB-** der Platine an, je nach Ausführung, **VIN** oder **VBUS** (was auch immer das bedeutet) und **GND** angelötet. 
-
-Optional kann die Kombination nun mit etwas breitem Schrumpfschlauch oder Isolierband geschützt werden. Aber auch ohne dieses Schutzes hat sich NOKOlino dank Füllwatte als seeehr robust erwiesen.  
+  
+![USB Port](http://www.nikolairadke.de/Nokolino/usb.jpg)  
+  
+Nun kann die Verkabelung mit dem breiten, schwarzen **Schrumpfschlauch** geschützt werden. Wer keinen Heißluftfön zur Hand hat, kann auch Isolierband nehmen, auch Tesafilm geht. Aber auch ohne diesen Schutz hat sich Nokolino dank Füllwatte als seeehr robust erwiesen.  
   
 ### Akku
 
