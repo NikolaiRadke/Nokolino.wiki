@@ -4,7 +4,7 @@ Nokolino stillt seinen Hunger mit einem **1200mAh-Akku**, der über das **Lademo
 
 ### USB-Port
 
-Dieser Anschluss wird Nokolinos Schnittstelle zur Außenwelt.
+Dieser Anschluss wird Nokolinos Schnittstelle zur Außenwelt. 
 
 ![USB Port](http://www.nikolairadke.de/Nokolino/usb.jpg)  
 
@@ -24,9 +24,9 @@ Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. Zunächst werd
   
 ![Nokolino Akku](http://www.nikolairadke.de/Nokolino/akku_pins.jpg)  
 
-### Zeit für einen Test
+### Zeit für einen Test  
   
-
+Nun ist eigentlich schon fast alles fertig. Fast. Der **Attiny** muss in den Sockel, der **Punkt** auf dem Chip muss rechts unten bei der **Kerbe** des Sockels liegen. Und nun: **Einschalten!** Nokolino sollte jetzt ein *Piep* von sich geben. 
 
 **Hinweis:** Die LEDs des Lademoduls können durch den Stoff scheinen. So kann man sehen, ob NOKOlino noch geladen wird. Wen das stört, kann sie mit etwas Textil- oder Isolierband abkleben.  
   
