@@ -4,7 +4,7 @@ Nokolinos Innenleben besteht im Wesentlichen aus einem Stapel von zwei Platinen 
   
 ![Nokolino innen](http://www.nikolairadke.de/NOKOlino_2/nokolino_innen.png)  
 
-Die **obere Platine** dient als Schaltfläche, die auf den vier Einzeltastern aufliegt, um die Schaltfläche möglichst groß zu machen. Hier wird auch der Lautsprecher angebracht, die Platine dient gleichzeitig als Schutzabdeckung. Auf der **Hauptplatine** befindet sich die eigentliche Elektronik. Hier wird Lötarbeit erforderlich. Von dort gehen auch die Kabel für die **USB-Ladebuchse** und den **Schalter** ab. **Unterhalb** der Hauptplatine befindet sich schließlich der Akku.  
+Die **obere Platine** dient als Schaltfläche, die auf den vier Einzeltastern aufliegt, um die Schaltfläche möglichst groß zu machen. Hier wird auch der Lautsprecher angebracht, die Platine dient gleichzeitig als Schutzabdeckung. Auf der **Hauptplatine** befindet sich die eigentliche Elektronik. Hier wird Lötarbeit erforderlich. Von dort gehen auch die Kabel für die **USB-Buchse** und den **Schalter** ab. **Unterhalb** der Hauptplatine befindet sich schließlich der Akku.  
   
 Wer mag, kann einen Blick auf den Schaltplan werfen, um NOKOlinos Funktionsweise zu verstehen. Benötigt wird er aber nicht.  
 [Schaltplan Nokolino](https://github.com/NikolaiRadke/Nokolino/tree/master/schematics/Nokolino.pdf)  
