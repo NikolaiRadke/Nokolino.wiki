@@ -50,18 +50,12 @@ Alle anderen [starten hier](Was-kann-Nokolino).
 [Bauanleitung Technik](Bauanleitung_Technik)  
 [Teil 1: Platinen](Nokolino_Platinen)  
 [Teil 2: Stromversorgung](Nokolino_Stromversorgung)  
+[Teil 3: Abschließende Arbeiten](Nokolino_fastfertig)  
+[Bauanleitung Monster](Nokolino_Huelle)    
+[Fertig](Fertig)  
   
-[Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
-[Benötigtes Material](NOKOlinos-Material)  
-[Einkaufsliste](Einkaufsliste)  
 [Der ATtiny](Attiny)  
 [MP3s aufspielen](MP3s-aufspielen)  
-[Bauanleitung Prototyp](Prototyp)  
-
- 
-[Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
-[Bauanleitung Monster](NOKOlino_Huelle)  
-[Fertig](Fertig)  
 [Optionale Features](Optional)  
 [Mitmachen!](Mitmachen)  
 [Feedback](Feedback)  
