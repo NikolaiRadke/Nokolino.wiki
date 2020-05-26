@@ -30,5 +30,7 @@ Alle unteren Pins sollen nun mit der Zange gekürzt werden, natürlich nicht die
   
 Der **Akku** wird mit dem **Klebepad** versehen und auf die Rückseite geklebt. Darauf achten, dass die Anschlusskabel **links** hinausgeführt werden, die Beschriftung des Akkus sollte also zu sehen sein. Ui, passt genau drauf! Die andere Seite wird mit der Platine verklebt. Es ist wichtig, dass der Akku **auf keinen Fall von Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! Aber keine Angst, das Klebepad ist dick und schützt hervorragend. Das Kabel wird vorher angeschlossen und elegant daneben drapiert.  
   
+![Akku aufkleben](http://www.nikolairadke.de/Nokolino/akku_aufkleben.jpg)  
+  
 Links und rechts neben dem Akku liegen noch die Pins der Taster unschön frei. Die beiden Streifen **Acrylband** kommen genau hier rüber und sorgen dafür, dass sie später nicht spürbar sind.  
   
