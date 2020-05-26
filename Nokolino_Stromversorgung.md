@@ -22,8 +22,6 @@ Beide **On/Off-Kabel** werden mit dem **Schalter** verbunden, welches Kabel an w
 
 Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. Zunächst werden die beiden **gewinkelten Pins** auf der Unterseite der Platine angebracht. Keine Sorge, wenn sie etwas schief werden sollten, sie sind biegsam. An diese Winkel kommt der Stecker des Akkus.  
   
-Der **Akku** selbst wird mit dem Klebepad versehen und auf die Rückseite geklebt. Daher müssen die Pins dort gekürzt werden. Es ist wichtig, dass der Akku **auf keinen Fall von den Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! 
-  
 ![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino_2/akku_anschluss.png)  
 
 **Hinweis:** Die LEDs des Lademoduls können durch den Stoff scheinen. So kann man sehen, ob NOKOlino noch geladen wird. Wen das stört, kann sie mit etwas Textil- oder Isolierband abkleben.  
@@ -32,4 +30,4 @@ Der **Akku** selbst wird mit dem Klebepad versehen und auf die Rückseite gekleb
 
 Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für geladen oder blau für aufgeladen. Zeit, NOKOlino zu erwecken und den Schalter umzulegen. Ein paar Sekunden warten (niemand ist sofort wach!) und eine Taste gedrückt - Du bist fast fertig, NOKOlino! 
   
-Es geht zu [Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
+Es geht zu [Teil 3: Abschließende Arbeiten](Nokolino_fastfertig)  
