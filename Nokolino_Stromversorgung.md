@@ -15,9 +15,9 @@ Nun kann die Verkabelung mit dem breiten, schwarzen **Schrumpfschlauch** geschü
 ### Schalter
 
 Beide **On/Off-Kabel** werden mit dem **Schalter** verbunden, welches Kabel an welcher Seite liegt, ist dabei unwichtig. Die Kabel sollten am äußeren Ende anbegracht werden. Liegen sie zu weit innen, zersört die Hitze des Lötkolbens den Schalter. Danach werden die beiden Arme umgebogen.
-
+  
+![Schalter](http://www.nikolairadke.de/Nokolino/schalter.jpg)  
  
-
 ### Akku
 
 Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. der Stecker am Akku kann mit einem Seitenschneider entfernt, die Kabel etwas gekürzt und an die Anschlusstellen entsprechend der Beschriftung gelötet werden. Der Akku selbst wird mit Montageband versehen und auf die Rückseite geklebt. Daher müssen die Pins dort gekürzt werden. Es ist wichtig, dass der Akku **auf keinen Fall von den Pins durchstochen** wird - LiPo-Akkus sind die wirkliche Monster! 
