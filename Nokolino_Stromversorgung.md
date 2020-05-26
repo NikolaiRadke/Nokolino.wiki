@@ -22,7 +22,7 @@ Beide **On/Off-Kabel** werden mit dem **Schalter** verbunden, welches Kabel an w
 
 Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. Zunächst werden die beiden **gewinkelten Pins** auf der Unterseite der Platine angebracht. Keine Sorge, wenn sie etwas schief werden sollten, sie sind biegsam. An diese Winkel kommt der **Stecker des Akkus**. Ja, nur Mut. **Rot** an **+** und **Schwarz** an **-**. Dabei aber nicht die Pins berühren, Akkus mögen keine Kurzschlüsse!    
   
-![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino_2/akku_pins.jpg)  
+![Nokolino Akku](http://www.nikolairadke.de/Nokolino/akku_pins.jpg)  
 
 ### Zeit für einen Test
   
