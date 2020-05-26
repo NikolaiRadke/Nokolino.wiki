@@ -8,8 +8,9 @@
 [Der Bausatz](Nokolino-Bausatz)  
 [Bausatz Technik](Bausatz_Technik)  
 [Bausatz Hülle](Bausatz_Huelle)  
-[Bauanleitung Technik](Bauanleitung_Technik) 
-
+[Bauanleitung Technik](Bauanleitung_Technik)  
+[Teil 1: Platinen](Nokolino_Platinen)  
+  
 [ATtiny programmieren](Attiny_programmieren)  
 [Sprachset aufspielen](Sprachset)  
 [Optionale Features](Optional)  
