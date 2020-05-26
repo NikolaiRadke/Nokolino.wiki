@@ -5,7 +5,7 @@ eingesetzt.
 
 ### Teile auflöten
 
-Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die **Hauptlatine** gelötet, der **Lautsprecher** an die **obere Platine** geschraubt mithilfe der (längeren) **M2 8mm-Schrauben** und den **Muttern** mit der Hauptplatine verbunden.   
+Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die Platinen angebracht.
   
 Beim **Lademodul** fehlen jedoch die Beinchen: Einfach etwas vom roten, vorjher abisolierten Draht durch die Lötstellen führen und etwas zum Fixieren umbiegen, dann oben und unten anlöten und dann kürzen. Nicht zu großzügig mit dem Draht sein, der wird später noch gebraucht. Alternativ kann auch das Modul mit Einzelpins versehen und aufgelötet werden. Bitte nicht direkt nur mit Lötzinn auflöten, das könnte zu heiß werden und die Lötpads ablösen.    
   
@@ -18,6 +18,8 @@ Beim **Sockel** auf die Kerbe achten!
 Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch die beiden **Löcher** geführt, um die vier Kabel festzuhalten. Ein Seitenschneider stutzt den Schlingel zurecht.  
 
 Bei den **Tastern** darauf achten, dass sie schön gerade sitzen, damit die obere Platine ebenfalls gerade aufliegen kann. Den vierten Taster vor dem USB-Port des **MP3-Moduls** nicht nicht auflöten, sonst wird das anbringen des USB-Steckers zu fummelig.  
+  
+Der **Lautsprecher** an die **obere Platine** geschraubt mithilfe der (längeren) **M2 8mm-Schrauben** und den **Muttern** mit der Hauptplatine verbunden an **+** und **-** verbunden. *Moment mal!* Es gibt doch bei Mono gar kein Plus und Minus. Das ist richtig, aber die Beschriftung spart Rückfragen.     
   
 ![NOKOlino Platinen](http://www.nikolairadke.de/NOKOlino_2/platinen.png)  
 
