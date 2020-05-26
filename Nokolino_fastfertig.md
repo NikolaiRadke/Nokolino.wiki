@@ -43,4 +43,8 @@ Zu guter Letzt wird die obere Platine aufgelegt, dabei darauf achten, dass die K
 Der Clou ist - dank der Kappen kann des Innenleben wieder aufgeklappt werden, sollte mal etwas kaputt gehen. Nachhaltig gedacht, nicht wahr?  
 
 
+## Weiter
+  
+Nach dem Einschalten funktioniert natürlich alles. Jetzt kann dieses Spielwerk noch in eine Hülle. Dazu könnte eine ausgediente Spieluhr dienen, um ihr neues Leben einzuhauchen, oder eben, wie hier, in ein knuddeliges Monsterkostüm genährt werden.  
+
   
