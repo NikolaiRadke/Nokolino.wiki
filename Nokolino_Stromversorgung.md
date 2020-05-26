@@ -4,17 +4,15 @@ Nokolino stillt seinen Hunger mit einem **1200mAh-Akku**, der über das **Lademo
 
 ### USB-Port
 
-Dieser Anschluss wird Nokolinos Schnittstelle zur Außenwelt. 
-
+Dieser Anschluss wird Nokolinos Schnittstelle zur Außenwelt. Die **vier USB-Kabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt. Dann wird **USB+** an **VBUS** (was auch immer das bedeutet), **USB-** and **GND**, **D+** and **D+** und schließlich **D-** an **D-** gelötet. 
+  
 ![USB Port](http://www.nikolairadke.de/Nokolino/usb.jpg)  
-
-Die **vier USB-Kabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt. Dann wird **USB+** an **VBUS** (was auch immer das bedeutet), **USB-** and **GND**, **D+** and **D+** und schließlich **D-** an **D-** gelötet. 
   
 Nun kann die Verkabelung mit dem breiten, schwarzen **Schrumpfschlauch** geschützt werden. Wer keinen Heißluftfön zur Hand hat, kann auch Isolierband nehmen, auch Tesafilm geht. Aber auch ohne diesen Schutz hat sich Nokolino dank Füllwatte als seeehr robust erwiesen.  
   
 ### Schalter
 
-Beide **On/Off-Kabel** werden mit dem **Schalter** verbunden, welches Kabel an welcher Seite liegt, ist dabei unwichtig. Die Kabel sollten am äußeren Ende anbegracht werden. Liegen sie zu weit innen, zersört die Hitze des Lötkolbens den Schalter. Danach werden die beiden Arme umgebogen.
+Beide **On/Off-Kabel** werden so weit gekürzt, dass sie in die rechte Pfote des Monsters reichen, lieber etwas mehr. mit dem **Schalter** verbunden, welches Kabel an welcher Seite liegt, ist dabei unwichtig. Die Kabel sollten am äußeren Ende anbegracht werden. Liegen sie zu weit innen, zersört die Hitze des Lötkolbens den Schalter. Danach werden die beiden Arme umgebogen.
   
 ![Schalter](http://www.nikolairadke.de/Nokolino/schalter.jpg)  
  
