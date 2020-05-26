@@ -24,12 +24,10 @@ Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. Zunächst werd
 
 ### Zeit für einen Test  
   
-Nun ist eigentlich schon fast alles fertig. Fast. Der **Attiny** muss in den Sockel, der **Punkt** auf dem Chip muss rechts unten bei der **Kerbe** des Sockels liegen. Und nun: **Einschalten!** Nokolino sollte jetzt ein *Piep* von sich geben. 
-
-**Hinweis:** Die LEDs des Lademoduls können durch den Stoff scheinen. So kann man sehen, ob NOKOlino noch geladen wird. Wen das stört, kann sie mit etwas Textil- oder Isolierband abkleben.  
+Nun ist eigentlich schon fast alles fertig. Fast. Der **Attiny** muss in den Sockel, der **Punkt** auf dem Chip muss rechts unten bei der **Kerbe** des Sockels liegen. Und nun: **Einschalten**, ein paar Sekunden warten (niemand ist sofort wach!), Nokolino sollte jetzt ein *Piep* von sich geben. 
   
 ### Und weiter
 
-Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für geladen oder blau für aufgeladen. Zeit, NOKOlino zu erwecken und den Schalter umzulegen. Ein paar Sekunden warten (niemand ist sofort wach!) und eine Taste gedrückt - Du bist fast fertig, NOKOlino! 
+Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für laden oder blau für aufgeladen. **Hinweis:** Die LEDs des Lademoduls können durch den Stoff scheinen. So kann man sehen, ob NOKOlino noch geladen wird. Wen das stört, kann sie mit etwas Textil- oder Isolierband abkleben. Du bist fast fertig, Nokolino! 
   
 Es geht zu [Teil 3: Abschließende Arbeiten](Nokolino_fastfertig)  
