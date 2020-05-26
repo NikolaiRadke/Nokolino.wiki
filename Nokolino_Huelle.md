@@ -12,21 +12,21 @@ Nokolions Aussenhaut ist eine kleinere Variante von Nokos Schnittmuster, der wie
    
 ![NOKOlino Hülle](http://www.nikolairadke.de/NOKOlino_2/nokolino_huelle.png)    
   
-**4.** Gesicht entwerfen: NOKO kann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie NOKOlino ausschauen soll.  
+**4.** Gesicht entwerfen: Nokolinokann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie Nokolino ausschauen soll.  
   
 **5.** Auge(n), Mund, Nase usw. mit Stickgarn mit groben Stichen von Hand aufnähen. Normaler Sticktwist aus sechs Fäden ist zu dick, einfach zu **dreifädigem** Twist halbieren.
 
 **6.** Vorder- und Rückseite Rechts auf Rechts stecken. Zusammennähen.  Dabei eine Öffnung für **USB-Anschluss und Schalter** lassen. Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
   
-**7.** Hülle vorsichtig um NOKOlino ziehen. NOKOlino mit Füllwatte füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus 3 Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
+**7.** Hülle vorsichtig um Nokolino ziehen. Nokolino mit Füllwatte füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus 3 Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
   
 **8.** Den USB-Eingang samt Schalter mit ein paar Handstichen fixieren:
   
 ![NOKOlino Schalter](http://www.nikolairadke.de/NOKOlino_2/nokolino_schalter.png)  
   
-**14.** Noch einmal mit Füllwatte nachmodellieren, denn NOKOlino wird jetzt geschlossen, eingeschaltet und getestet.  
+**14.** Noch einmal mit Füllwatte nachmodellieren, denn Nokollino wird jetzt geschlossen, eingeschaltet und getestet.  
 
 ### Und fertig!    
 
 Wirklich?    
-Ein paar kleine Schritte sind noch zu erledigen, und zwar im letzten Kapitel mit dem bedeutungsvollen Namen [Fertig!](Fertig). Dort gibt es auch ein Foto vom NOKOlino aus diesem Wiki.  
+Ein paar kleine Schritte sind noch zu erledigen, und zwar im letzten Kapitel mit dem bedeutungsvollen Namen [Fertig!](Fertig). Dort gibt es auch ein Foto vom Nokolino aus diesem Wiki.  
