@@ -10,6 +10,7 @@
 [Bausatz Hülle](Bausatz_Huelle)  
 [Bauanleitung Technik](Bauanleitung_Technik)  
 [Teil 1: Platinen](Nokolino_Platinen)  
+[Teil 2: Stromversorgung](Nokolino_Stromversorgung)  
   
 [ATtiny programmieren](Attiny_programmieren)  
 [Sprachset aufspielen](Sprachset)  
