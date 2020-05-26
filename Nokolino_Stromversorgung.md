@@ -8,11 +8,15 @@ Dieser Anschluss wird Nokolinos Schnittstelle zur Außenwelt.
 
 ![USB Port](http://www.nikolairadke.de/Nokolino/usb.jpg)  
 
-Die **vier USB-Kabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt. Dann wird **USB+** an **VBUS** (was auch immer das bedeutet), **USB-** and **GND**, **D+** and **D+** und schleißlich **D-** an **D-** gelötet. 
+Die **vier USB-Kabel** werden nun auf ca. **5 cm**, je nach Designvorstellung, gekürzt. Dann wird **USB+** an **VBUS** (was auch immer das bedeutet), **USB-** and **GND**, **D+** and **D+** und schließlich **D-** an **D-** gelötet. 
   
 Nun kann die Verkabelung mit dem breiten, schwarzen **Schrumpfschlauch** geschützt werden. Wer keinen Heißluftfön zur Hand hat, kann auch Isolierband nehmen, auch Tesafilm geht. Aber auch ohne diesen Schutz hat sich Nokolino dank Füllwatte als seeehr robust erwiesen.  
   
-Die anderen Enden kommen an der Platine an die **On/Off**-Pins, welches Kabel wo liegt, ist dabei unwichtig.
+### Schalter
+
+Beide **On/Off-Kabel** werden mit dem **Schalter** verbunden, welches Kabel an welcher Seite liegt, ist dabei unwichtig. Die Kabel sollten am äußeren Ende anbegracht werden. Liegen sie zu weit innen, zersört die Hitze des Lötkolbens den Schalter. Danach werden die beiden Arme umgebogen.
+
+ 
 
 ### Akku
 
