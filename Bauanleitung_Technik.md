@@ -10,4 +10,4 @@ Wer mag, kann einen Blick auf den Schaltplan werfen, um NOKOlinos Funktionsweise
 [Schaltplan Nokolino](https://github.com/NikolaiRadke/Nokolino/tree/master/schematics/Nokolino.pdf)  
 
 Lötkolben heiß? Kaffee fertig? Auf geht's!  
-[Teil 1: Platinen](Nokolino_Platine)  
+[Teil 1: Platinen](Nokolino_Platinen)  
