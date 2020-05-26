@@ -17,8 +17,8 @@ Beim **Sockel** auf die Kerbe achten!
 
 Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch die beiden **Löcher** geführt, um die vier Kabel festzuhalten. Ein Seitenschneider stutzt den Schlingel zurecht.  
 
-(**Achtung:** Auf dem Foto stimmen die Anschlussbezeichnungen nicht, die Position ist aber korrekt. In den Gerber-Files und den erhältlichen Platinen stimmen die Bezeichnungen.)  
-
+Bei den **Tastern** darauf achten, dass sie schön gerade sitzen, damit die obere Platine ebenfalls gerade aufliegen kann. Den vierten Taster vor dem USB-Port des **MP3-Moduls** nicht nicht auflöten, sonst wird das anbringen des USB-Steckers zu fummelig.  
+  
 ![NOKOlino Platinen](http://www.nikolairadke.de/NOKOlino_2/platinen.png)  
 
  Anschließend werden auf der Rückseite die Lötpins mit einem Seitenschneider gekürzt und mit **Schmirgelpapier** etwas geschliffen, damit keine Spitzen unnötig Platz zwischen **Akku** und Platine wegnehmen oder sich später durch die Hülle bohren.  
