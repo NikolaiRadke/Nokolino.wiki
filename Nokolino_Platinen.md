@@ -7,7 +7,7 @@ eingesetzt.
 
 Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die **Hauptlatine** gelötet, der **Lautsprecher** an die **obere Platine** geschraubt und mit der Hauptplatine verbunden.   
   
-Beim **Lademodul** fehlen jedoch die Beinchen: Entweder können hier Pins einer Stiftleiste verwendet werden, oder einfach etwas Draht durchgeführt und oben und unten angelötet und dann gekürzt werden. Alternativ kann auch das Modul mit Lötzinn direkt angelötet werden. Um das Auflöten zu erleichtern, kann das Modul mit ein bisschen **Montageband** fixiert werden.  
+Beim **Lademodul** fehlen jedoch die Beinchen: Einfach etwas vom roten, Draht durchgeführen, oben und unten anlöten und dann kürzen. Nicht zu großzügig mit dem Draht sein, der wird später noch gebraucht. Alternativ kann auch das Modul mit Einzelpins versehen und aufgelötet werden.  
   
 Das **MP3-Modul** hat nur auf einer Seite Pins und somit stark Schlagseite. Hier kann einfach das **Klebepad** zwischen Modul und Platine geklemmt und nach dem Einlöten rausgezogen werden.   
 
