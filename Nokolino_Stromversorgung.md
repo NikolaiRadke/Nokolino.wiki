@@ -22,7 +22,7 @@ Auf der Rückseite der Hauptplatine wird nun der Akku angebracht. Zunächst werd
   
 ![Nokolino Akku](http://www.nikolairadke.de/Nokolino/akku_pins.jpg)  
 
-### Zeit für einen Test  
+## Zeit für einen Test  
   
 Nun ist eigentlich schon fast alles fertig. Fast. Der **Attiny** muss in den Sockel, der **Punkt** auf dem Chip muss rechts unten bei der **Kerbe** des Sockels liegen. Und nun: **Einschalten**, ein paar Sekunden warten (niemand ist sofort wach!), Nokolino sollte jetzt ein *Piep* von sich geben. 
   
