@@ -16,7 +16,7 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
   
 * **"Brickhub"** für Fehlerkorrekturen.  
-* **"Sven Tiffe" für Fehlerkorrekturen.  
+* **Sven Tiffe** für Fehlerkorrekturen.  
 * **"mettmaniac** für Hinweise, wie der ATtiny mit einem Arduino Mega bespielt werden kann.  
 * **Horst Friedrich** - für die Phototransistor-Idee.  
 * **Daniel Bachfeld (Make:)** - für die kabellose QI-Idee.  
