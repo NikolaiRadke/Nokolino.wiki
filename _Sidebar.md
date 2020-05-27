@@ -13,14 +13,13 @@
 [Teil 2: Stromversorgung](Nokolino_Stromversorgung)  
 [Teil 3: Abschließende Arbeiten](Nokolino_fastfertig)  
 [Bauanleitung Monster](Nokolino_Huelle)  
-  
-[ATtiny programmieren](Attiny_programmieren)  
-[Sprachset aufspielen](Sprachset)  
-[Optionale Features](Optional)  
-  
 [Fertig](Fertig)  
 [Mitmachen!](Mitmachen)  
 [Feedback](Feedback)  
 [Danke](Danke)  
+
+[Optionale Features](Optional)   
+[ATtiny programmieren](Attiny_programmieren)  
+[Sprachset aufspielen](Sprachset)  
 [NOKOlino in Make Magazin](NOKOlino-Make)
  
