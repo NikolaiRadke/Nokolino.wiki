@@ -7,8 +7,9 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 * **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
 * **Carsten Caniglia** für die männliche Stimme. Hier ist seine [Homepage](https://filmmakers.de/carsten-caniglia). 
 * **Norma Anthes** für die weibliche Stimme. Hier ist ihre [Homepage](http://norma-anthes.de).   
-* **Thomas Stolt** für die Mitentwicklung der Platine.  
 * **Elisabeth Seidl** für die Unterstützung bei der grafischen Gestaltung.  
+* **Thomas Stolt** für die Mitentwicklung der Platine.  
+* **Jan Fanslau** für die Unterstützung bei der Platine und Bier.  
 * **Helga Hanssen (Make:)** für die Vorstellung im Heise-Ticker und im Magazin.  
 * **Make: Magazin** für die Maker Faires und die Bausätze.  
 * **Kristina Fischer** (Maker Faire) für das Anbeiten des Bausatzes.  
