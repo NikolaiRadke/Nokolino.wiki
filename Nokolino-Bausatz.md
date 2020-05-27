@@ -7,5 +7,6 @@ Jetzt ist Beschehrung! Was ist denn da alles drin? Eine Tüte Elektronikkram, ei
 Im Grunde sind es zwei Bausätze in einem: der **technische Bausatz** und der **Nähbausatz**. Zunächst wird der technische Bausatz vorgestellt und dann zu einem Innenleben zusammengebaut. Anschließend folgt die flauschige Hülle. Die Nähsachen können also erstmal wieder zurück in den Beutel. Wegen der Sicherheit.    
 
 ## Weiter...
+  
 Aufgabe für das nächste Kapitel: Die lustige rosa (antistatische) Tüte öffnen und den Inhalt anschauen. **Achtung**: Darin sind auch Kleinteile, die leicht verloren gehen können. Bereit?  
 [Hier geht es weiter](Bausatz_Technik).
