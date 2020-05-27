@@ -51,12 +51,12 @@ Alle anderen [starten hier](Was-kann-Nokolino).
 [Teil 1: Platinen](Nokolino_Platinen)  
 [Teil 2: Stromversorgung](Nokolino_Stromversorgung)  
 [Teil 3: Abschließende Arbeiten](Nokolino_fastfertig)  
-[Bauanleitung Monster](Nokolino_Huelle)    
+[Bauanleitung Monster](Nokolino_Huelle)  
 [Fertig](Fertig)  
-  
-[Der ATtiny](Attiny)  
-[MP3s aufspielen](MP3s-aufspielen)  
-[Optionale Features](Optional)  
 [Mitmachen!](Mitmachen)  
 [Feedback](Feedback)  
-[Danke](Danke)    
+[Danke](Danke)  
+ 
+[Optionale Features](Optional)   
+[Der ATtiny](Attiny)  
+[MP3s aufspielen](MP3s-aufspielen)  
