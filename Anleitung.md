@@ -4,4 +4,4 @@ Nokolino hat genau eine Taste - die Bedienung sollte also wirklich leicht fallen
   
 [Nokolino/manual/](https://github.com/NikolaiRadke/Nokolino/tree/master/manual)  
 
-Die zweite Datei, [Nokolino_german_print.pdf](https://github.com/NikolaiRadke/Nokolino/blob/master/manual/Nokolino_german_print.pdf), ist zum platzsparenden Drucken einer A5-Anleitung vorgesehen und entsprechend sortiert. Beidseitig mit "langer Rand" und zwei Seiten auf einer ausdrucken, falten, fertig.  
+Die zweite Datei, [Nokolino_german_print.pdf](https://github.com/NikolaiRadke/Nokolino/blob/master/manual/Nokolino_german_print.pdf), ist zum platzsparenden Drucken einer A5-Anleitung vorgesehen und entsprechend sortiert. Beidseitig mit "langer Rand" ausdrucken, falten, fertig.  
