@@ -22,4 +22,3 @@
 [ATtiny programmieren](Attiny_programmieren)  
 [Sprachset aufspielen](Sprachset)  
 [NOKOlino in Make Magazin](NOKOlino-Make)
- 
