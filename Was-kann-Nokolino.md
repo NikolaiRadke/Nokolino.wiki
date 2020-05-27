@@ -14,6 +14,8 @@ Wird seine Taste gedrückt, fängt er an zu lachen. Wenn er einfach nur eingesch
   
 **Bauchtaste**  
   
+![Bauchtaste](http://www.nikolairadke.de/Nokolino/bauchtaste.jpg)  
+  
 Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrecklich kitzelig. Diese Taste besteht eigenlich aus vier Einzeltastern, die zusammen eine große Schaltfläche ergeben. Kann man nicht verfehlen.    
   
 **USB-Anschluss**  
