@@ -5,6 +5,7 @@ Nokolino ist jetzt zu Hause, der kleine Bruder von Noko. Der kleine freche Brude
 **Noko** steht für **No**ras und Ni**ko**s Monster. Nokolino ist also ein kleiner Noko.
 
 ### Was kann Nokolino?
+  
 Wenn rumsitzen und ab und an einen Kommentar von sich geben ein Können ist, so kann Nokolino das wirklich gut. Es gibt ihn in männlich oder weiblich und seine Monstererscheinung kann individuell gestaltet werden. 
 
 ### Ah ja. Und was kann er ...rein technisch?
@@ -13,12 +14,10 @@ Wird seine Taste gedrückt, fängt er an zu lachen. Wenn er einfach nur eingesch
   
 **Bauchtaste**  
   
-![NOKOlino Bauch](http://www.nikolairadke.de/NOKOlino_2/nokolino_bauch.png)  
 Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrecklich kitzelig. Diese Taste besteht eigenlich aus vier Einzeltastern, die zusammen eine große Schaltfläche ergeben. Kann man nicht verfehlen.    
   
 **USB-Anschluss**  
   
-![NOKOlino_USB](http://www.nikolairadke.de/NOKOlino_2/nokolino_usb.png)  
 Etwa drei Tage lang unterhält er seine Mitmenschen und Mitmonster, bevor er wieder zum Füttern an die Steckdose muss. Über den USB-Port kann auch ein neues Sprachset eingespielt werden. Das funktioniert fast wie bei einem USB-Stick. Wird nur eine Datei aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.  
 
 **Ein- und Ausschalter**  
@@ -26,16 +25,20 @@ Etwa drei Tage lang unterhält er seine Mitmenschen und Mitmonster, bevor er wie
 Und das Beste: Man kann ihn ausschalten, sofern man nicht gerne nachts geweckt werden will. Das schont Nerven und Akku. 
 
 ### Was kann man also mit ihm machen??
+  
 Nun, was kann man mit einem Hamster machen? Gerne haben. Anfassen. Knuddeln. Mitnehmen. Freunden zeigen. Mitmenschen ärgern und Nokolino unter das Bett legen, denn ein anständiges Monster mag Faxen!  
 
 ### Anleitung
+  
 Wie man Nokolino bedient, wird in der (äußerst knappen) [Anleitung](Anleitung) beschrieben. Die liegt als PDF vor.
 
 ### Geht da noch mehr?
+  
 Ja! Es gibt noch einige optionale Features, die im entsprechenden [Kapitel](Optional) behandelt werden. Wer also an den folgenden Features interessiert wäre, muss dort vorher einen Blick reinwerfen:
 * Nokolino ohne Startton  
 * Nokolino mit Fototransistor    
 * Nokolino kabellos  
   
 ## Weiter geht's
+  
 Genau. Weiter geht es mit der Beschreibung des [Bausatzes](Nokolino-Bausatz).
