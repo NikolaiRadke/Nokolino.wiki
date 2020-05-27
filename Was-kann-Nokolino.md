@@ -20,6 +20,8 @@ Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrec
   
 **USB-Anschluss**  
   
+![USB-Anschluss](http://www.nikolairadke.de/Nokolino/usb-anschluss.jpg)  
+  
 Etwa drei Tage lang unterhält er seine Mitmenschen und Mitmonster, bevor er wieder zum Füttern an die Steckdose muss. Über den USB-Port kann auch ein neues Sprachset eingespielt werden. Das funktioniert fast wie bei einem USB-Stick. Wird nur eine Datei aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.  
 
 **Ein- und Ausschalter**  
