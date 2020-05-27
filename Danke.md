@@ -10,7 +10,7 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 * **Thomas Stolt** für die Mitentwicklung der Platine.  
 * **Helga Hanssen (Make:)** für die Vorstellung im Heise-Ticker und im Magazin.  
 * **Make: Magazin** für die Maker Faires und die Bausätze.  
-* **Kristina Fischer (Maker Faire) für das Anbeiten des Bausatzes.  
+* **Kristina Fischer** (Maker Faire) für das Anbeiten des Bausatzes.  
   
 Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
   
