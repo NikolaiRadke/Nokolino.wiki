@@ -25,7 +25,9 @@ Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrec
 Etwa drei Tage lang unterhält er seine Mitmenschen und Mitmonster, bevor er wieder zum Füttern an die Steckdose muss. Über den USB-Port kann auch ein neues Sprachset eingespielt werden. Das funktioniert fast wie bei einem USB-Stick. Wird nur eine Datei aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.  
 
 **Ein- und Ausschalter**  
-
+  
+![Schalter](http://www.nikolairadke.de/Nokolino/anaus.jpg)  
+  
 Und das Beste: Man kann ihn ausschalten, sofern man nicht gerne nachts geweckt werden will. Das schont Nerven und Akku. 
 
 ### Was kann man also mit ihm machen??
