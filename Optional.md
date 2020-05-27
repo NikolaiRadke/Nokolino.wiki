@@ -35,4 +35,4 @@ So ein USB-Port ist doch recht filigran. Einmal drauf getreten und Nokolino muss
   
 ### Und weiter... immer noch?
   
-Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr dazu im folgenden Kapitel [Mitmachen](Mitmachen).  
+Wer seine Erfahrungen beim Bau teilen möchte, kann das sehr gerne tun. Mehr im folgenden Kapitel [Mitmachen](Mitmachen).  
