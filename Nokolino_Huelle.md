@@ -4,7 +4,7 @@ Nokolions Aussenhaut ist eine kleinere Variante von Nokos Schnittmuster, der wie
   
 **Zeitaufwand:** Ein bis zwei Stunden.  
   
-Zunächst Nokolinos **Innenleben** mit dem **beigen Microfleece** umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet Nokolino unentwegt, was den kleinen Racker zu einem Alptraum machen würde. Das Microfleece neigt kaum zum Pilling und schützt das Innenleben. Außerdem sorgt es dafür, dass die Ecken und Kanten geschmeidig werden. Ja, er wird ein echter Handschmeicheler.      
+Zunächst Nokolinos **Innenleben** mit dem **beigen Microfleece** umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet Nokolino unentwegt, was den kleinen Racker zu einem Alptraum machen würde. Das Microfleece neigt kaum zum Pilling und schützt das Innenleben. Außerdem sorgt es dafür, dass die Ecken und Kanten geschmeidig werden. Ja, er wird ein echter Handschmeicheler. Klar, dass Schalter und USB-Anschluss draussen bleiben.       
   
 Das **Schnittmuster** ausschneiden. Wer keines (mehr) hat, kann es sich [hier herunterladen](https://github.com/NikolaiRadke/Nokolino/blob/master/schematics/Nokolino_Pattern.pdf), dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausdrucken.  
   
@@ -16,7 +16,7 @@ Das **Gesicht** mit dem roten und weiußem **Filz** entwerfen. Nokolino kann lac
 
 Nun Vorder- und Rückseite Rechts auf Rechts stecken und zusammennähen. Dabei eine Öffnung für den **USB-Anschluss** lassen. Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
   
-Vorsichtig die Hülle um Nokolino ziehen. Nokolino mit **Füllwatte** füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus drei Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
+Vorsichtig die Hülle um Nokolino ziehen. Den **Schalter** in die **rechte Pfote** stecken und den **USB-Anschluss** so positionieren, dass er am Ende am **rechten Bein** landet. Nokolino mit **Füllwatte** füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus drei Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
   
 Zum Schluss den **USB-Eingang** paar Handstichen fixieren:
   
@@ -27,4 +27,4 @@ Dann noch einmal mit Füllwatte nachmodellieren, denn Nokollino wird jetzt mit d
 ### Und fertig!    
 
 Wirklich?    
-Ein paar kleine Schritte sind noch zu erledigen, und zwar im letzten Kapitel mit dem bedeutungsvollen Namen [Fertig!](Fertig). Dort gibt es auch ein Foto vom Nokolino aus diesem Wiki.  
+Ja. Dennoch gibt es ein weiteres Kapitel mit dem bedeutungsvollen Namen [Fertig](Fertig). Dort gibt es auch ein Foto vom Nokolino aus diesem Wiki.  
