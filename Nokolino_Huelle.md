@@ -4,27 +4,25 @@ Nokolions Aussenhaut ist eine kleinere Variante von Nokos Schnittmuster, der wie
   
 **Zeitaufwand:** Ein bis zwei Stunden.  
   
-**1.** Nokolinos Innenleben mit dem beigen Microfleece umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet Nokolino unentwegt, was den kleinen Racker zu einem Alptraum machen würde. Das Microfleece neigt kaum zum Pilling und schützt das Innenleben. Außerdem sorgt es dafür, dass die Ecken und Kanten geschmeidig werden. Ja, er wird ein echter Handschmeicheler.      
+Zunächst Nokolinos **Innenleben** mit dem **beigen Microfleece** umhüllen und vernähen, aber darauf achten, dass der Schalter bzw. die **obere Platine** noch schaltet. Ist die Hülle zu eng, redet Nokolino unentwegt, was den kleinen Racker zu einem Alptraum machen würde. Das Microfleece neigt kaum zum Pilling und schützt das Innenleben. Außerdem sorgt es dafür, dass die Ecken und Kanten geschmeidig werden. Ja, er wird ein echter Handschmeicheler.      
   
-**2.** Schnittmuster ausschneiden. Wer keines (mehr) hat, kann es sich [hier herunterladen](https://github.com/NikolaiRadke/Nokolino/blob/master/schematics/Nokolino_Pattern.pdf), dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausdrucken.  
+Das **Schnittmuster** ausschneiden. Wer keines (mehr) hat, kann es sich [hier herunterladen](https://github.com/NikolaiRadke/Nokolino/blob/master/schematics/Nokolino_Pattern.pdf), dabei die Druckereinstellungen auf **100%** stellen. Das Testquadrat prüfen. Muster ausdrucken.  
   
-**3.** Schnittmuster mit **1 cm** Nahtzugabe zweimal zuschneiden, dabei beachten, dass manche Stoffe eine Vorder- und eine Rückseite haben. Innenleben und Zuschnitt sollten nun (abgesehen vielleicht von der Farbe) etwa so aussehen:   
+Das Muster wird nun mit Stecknadeln auf dem Stoff fixiert und dann mit **1 cm Nahtzugabe** zweimal zugeschnitten, dabei beachten, dass manche Stoffe eine Vorder- und eine Rückseite haben. Der Zuschnitt sollte nun (abgesehen vielleicht von der Farbe) etwa so aussehen:   
    
 ![Nokolinos Huellee](http://www.nikolairadke.de/Nokolino/stoff.jpg)    
   
-**4.** Gesicht entwerfen: Nokolinokann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie Nokolino ausschauen soll.  
-  
-**5.** Auge(n), Mund, Nase usw. mit Stickgarn mit groben Stichen von Hand aufnähen. Normaler Sticktwist aus sechs Fäden ist zu dick, einfach zu **dreifädigem** Twist halbieren.
+Das **Gesicht** mit dem roten und weiußem **Filz** entwerfen. Nokolino kann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie Nokolino ausschauen soll. Auge(n), Mund, Nase usw. mit **Stickgarn** mit groben Stichen von Hand aufnähen. Normaler Sticktwist aus sechs Fäden ist zu dick, einfach zu **dreifädigem** Twist halbieren.
 
-**6.** Vorder- und Rückseite Rechts auf Rechts stecken. Zusammennähen.  Dabei eine Öffnung für **USB-Anschluss und Schalter** lassen. Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
+Nun Vorder- und Rückseite Rechts auf Rechts stecken und zusammennähen. Dabei eine Öffnung für den **USB-Anschluss** lassen. Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
   
-**7.** Hülle vorsichtig um Nokolino ziehen. Nokolino mit Füllwatte füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus 3 Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
+Vorsichtig die Hülle um Nokolino ziehen. Nokolino mit **Füllwatte** füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus drei Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
   
-**8.** Den USB-Eingang samt Schalter mit ein paar Handstichen fixieren:
+Zum Schluss den **USB-Eingang** paar Handstichen fixieren:
   
 ![NOKOlino Schalter](http://www.nikolairadke.de/NOKOlino_2/nokolino_schalter.png)  
   
-**9.** Noch einmal mit Füllwatte nachmodellieren, denn Nokollino wird jetzt geschlossen, eingeschaltet und getestet.  
+Dann noch einmal mit Füllwatte nachmodellieren, denn Nokollino wird jetzt mit den letzten Nähten geschlossen, eingeschaltet und getestet.  
 
 ### Und fertig!    
 
