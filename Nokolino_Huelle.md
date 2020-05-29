@@ -10,7 +10,7 @@ Nokolions Aussenhaut ist eine kleinere Variante von Nokos Schnittmuster, der wie
   
 **3.** Schnittmuster mit **1 cm** Nahtzugabe zweimal zuschneiden, dabei beachten, dass manche Stoffe eine Vorder- und eine Rückseite haben. Innenleben und Zuschnitt sollten nun (abgesehen vielleicht von der Farbe) etwa so aussehen:   
    
-![NOKOlino Hülle](http://www.nikolairadke.de/NOKOlino_2/nokolino_huelle.png)    
+![Nokolinos Huellee](http://www.nikolairadke.de/Nokolino/stoff.jpg)    
   
 **4.** Gesicht entwerfen: Nokolinokann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie Nokolino ausschauen soll.  
   
@@ -24,7 +24,7 @@ Nokolions Aussenhaut ist eine kleinere Variante von Nokos Schnittmuster, der wie
   
 ![NOKOlino Schalter](http://www.nikolairadke.de/NOKOlino_2/nokolino_schalter.png)  
   
-**14.** Noch einmal mit Füllwatte nachmodellieren, denn Nokollino wird jetzt geschlossen, eingeschaltet und getestet.  
+**9.** Noch einmal mit Füllwatte nachmodellieren, denn Nokollino wird jetzt geschlossen, eingeschaltet und getestet.  
 
 ### Und fertig!    
 
