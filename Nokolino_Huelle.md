@@ -12,7 +12,6 @@ Das **Schnittmuster** ausschneiden. Wer keines (mehr) hat, kann es sich [hier he
   
 Das Muster wird nun mit Stecknadeln auf dem Stoff fixiert und dann mit **1 cm Nahtzugabe** zweimal zugeschnitten, dabei beachten, dass manche Stoffe eine Vorder- und eine Rückseite haben. Der Zuschnitt sollte nun (abgesehen vielleicht von der Farbe) etwa so aussehen:   
    
-![Nokolinos Hülle](http://www.nikolairadke.de/Nokolino/stoff.jpg)  
 ![Nokolinos Hülle mit Innenleben](http://www.nikolairadke.de/Nokolino/huelle_und_innen.jpg)    
   
 Das **Gesicht** mit dem roten und weißem **Filz** entwerfen. Nokolino kann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie Nokolino ausschauen soll. Auge(n), Mund, Nase usw. mit **Stickgarn** mit groben Stichen von Hand aufnähen. Normaler Sticktwist aus sechs Fäden ist zu dick, einfach zu **dreifädigem** Twist halbieren.
