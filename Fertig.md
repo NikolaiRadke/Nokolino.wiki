@@ -1,8 +1,8 @@
 # Fertig
 
-**Tatsächlich.** Das ging doch relativ schnell, oder? Und hier ist der Tutorial-NOKOlino:
+**Tatsächlich.** Das ging doch relativ schnell, oder? Und hier ist der Bausatz-Nokolino:
   
-![NOKOlino ist fertig](http://www.nikolairadke.de/Nokolino/nokolino_fertig.jpg)  
+![Nokolino ist fertig](http://www.nikolairadke.de/Nokolino/nokolino_fertig.jpg)  
   
 Sein Akku sollte bei 1200mAh etwa drei Tage halten. Wird er via USB geladen, ergibt sich noch, baulich bedingt, ein Interessantes Detail: Die **LED** auf dem Lademodul zeigt an, ob er noch geladen wird. Nokolino leuchtet beim Laden also rot. Im Schritt...   
   
