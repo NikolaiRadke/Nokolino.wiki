@@ -29,7 +29,7 @@ In **Zeile 32** kann der Fototransitor noch getuned werden. Je kleiner der Wert,
 ## Nokolino kabellos  
   
 Idee: [Daniel Bachfeld (Make:)](https://www.heise.de/mediadaten/make/Die-Macher-2453985.html)  
-So ein USB-Port ist doch recht filigran. Einmal drauf getreten und Nokolino muss in die Monster-OP. Abhilfe schaffen ein **QI-Lademodul**.  
+So ein USB-Port ist doch recht filigran. Einmal drauf getreten und Nokolino muss in die Monster-OP. Abhilfe schaffen ein **QI-Lademodul**. 
 
 **Folgt in Kürze.** Wurde bereits getestet und funktioniert tadellos.  
   
