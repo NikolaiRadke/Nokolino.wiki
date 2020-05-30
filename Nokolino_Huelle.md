@@ -24,7 +24,7 @@ Vorsichtig die Hülle um Nokolino ziehen. Den **Schalter** in die **rechte Pfote
   
 Zum Schluss den **USB-Eingang** paar Handstichen fixieren:
   
-![NOKOlino Schalter](http://www.nikolairadke.de/NOKOlino_2/nokolino_schalter.png)  
+![NOKOlino Schalter](http://www.nikolairadke.de/Nokolino/usb_vernaehen.jpg)  
   
 Dann noch einmal mit Füllwatte nachmodellieren, denn Nokollino wird jetzt mit den letzten Nähten geschlossen, eingeschaltet und getestet.  
 
