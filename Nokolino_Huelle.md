@@ -22,7 +22,7 @@ Nun Vorder- und Rückseite Rechts auf Rechts - die schönen Seiten liegen aufein
   
 Vorsichtig die Hülle um Nokolino ziehen. Den **Schalter** in die **rechte Pfote** stecken und den **USB-Anschluss** so positionieren, dass er am Ende am **rechten Bein** landet. Nokolino mit **Füllwatte** füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus drei Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
   
-Zum Schluss den **USB-Eingang** paar Handstichen fixieren:
+Beim Schließen der Hülle von Hand darauf achten, dass wirklich nur der **USB-Anschluss** herausschaut. 
   
 ![NOKOlino Schalter](http://www.nikolairadke.de/Nokolino/usb_vernaehen.jpg)  
   
