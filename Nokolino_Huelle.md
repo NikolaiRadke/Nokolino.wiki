@@ -14,8 +14,10 @@ Das Muster wird nun mit Stecknadeln auf dem Stoff fixiert und dann mit **1 cm Na
    
 ![Nokolinos Hülle mit Innenleben](http://www.nikolairadke.de/Nokolino/huelle_und_innen.jpg)    
   
-Das **Gesicht** mit dem roten und weißem **Filz** entwerfen. Nokolino kann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie Nokolino ausschauen soll. Auge(n), Mund, Nase usw. mit **Stickgarn** mit groben Stichen von Hand aufnähen. Normaler Sticktwist aus sechs Fäden ist zu dick, einfach zu **dreifädigem** Twist halbieren.
-
+Das **Gesicht** mit dem roten und weißem **Filz** entwerfen. Nokolino kann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie Nokolino ausschauen soll. Auge(n), Mund, Nase usw. mit **Stickgarn** mit groben Stichen von Hand aufnähen. Normaler Sticktwist aus sechs Fäden ist zu dick, einfach zu **dreifädigem** Twist halbieren.  
+  
+![Gesicht modellieren](http://www.nikolairadke.de/Nokolino/modellieren.jpg)  
+  
 Nun Vorder- und Rückseite Rechts auf Rechts stecken und zusammennähen. Dabei eine Öffnung für den **USB-Anschluss** lassen. Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
   
 Vorsichtig die Hülle um Nokolino ziehen. Den **Schalter** in die **rechte Pfote** stecken und den **USB-Anschluss** so positionieren, dass er am Ende am **rechten Bein** landet. Nokolino mit **Füllwatte** füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus drei Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
