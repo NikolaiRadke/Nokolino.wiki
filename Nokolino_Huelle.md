@@ -18,11 +18,11 @@ Das **Gesicht** mit dem roten und weißen **Filz** entwerfen. Nokolino kann lach
   
 ![Gesicht modellieren](http://www.nikolairadke.de/Nokolino/modellieren.jpg)  
   
-Nun Vorder- und Rückseite Rechts auf Rechts - die schönen Seiten liegen aufeinander - stecken und zusammennähen. Dabei eine Öffnung lassen, um das **Innenleben** hineinstecken zu können. Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
+Nun Vorder- und Rückseite Rechts auf Rechts - die schönen Seiten liegen aufeinander - stecken und zusammennähen. Dabei eine Öffnung lassen, um das **Innenleben** hineinstecken zu können.**Achtung:** Nicht verschätzen, die Öffnung muss recht groß sein! Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
   
 Vorsichtig die Hülle um Nokolino ziehen. Den **Schalter** in die **rechte Pfote** stecken und den **USB-Anschluss** so positionieren, dass er am Ende am **rechten Bein** landet. Nokolino mit **Füllwatte** füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus drei Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem. Aber auch hier darauf achten, dass der Schalter nicht auf Dauer-an gestellt wird...    
   
-Beim Schließen der Hülle von Hand darauf achten, dass wirklich nur der **USB-Anschluss** herausschaut. 
+Beim Schließen der Hülle von Hand darauf achten, dass hinterher wirklich nur der **USB-Anschluss** herausschaut. Dazu den Stoff mit eingeklappter Nahtzugabe mit vielen kleinen Stichen möglichst eng um die USB-Anschluss herum nähen. Es hilft, die vordern beiden **kleinen Löcher**, durch die gerade so eine Nadel passt, zur Fixierung mit zu nutzen. Das ist etwas fummelig, aber notwendig, um den Anschluss sicher zu fixieren.  
   
 ![NOKOlino Schalter](http://www.nikolairadke.de/Nokolino/usb_vernaehen.jpg)  
   
