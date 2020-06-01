@@ -3,4 +3,5 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Nokolino/blob/master/NEWS.md)  
 
 # 2020
-* **27.05.2020** Das Wiki für den Nokolino-Bausatz ist beinahe fertig.
+  
+* **01.06.2020** Das Wiki ist fertig gestellt!  
