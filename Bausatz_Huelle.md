@@ -1,6 +1,6 @@
 # Bausatz Hülle
 
-Damit das kantige Innere zu einem echten Monster wird, braucht es eine Hülle. Niemand will wissen, dass Phantasialand in Wirklichkeit auch nur aus Zahnrädern und Kabeln besteht. Im Bausatz befinden sich einige flauschige Dinge, die jetzt vorgestellt werden.   
+Damit das kantige Innere zu einem echten Monster wird, braucht es eine Hülle. Niemand will wissen, dass Phantasialand in Wirklichkeit auch nur aus Zahnrädern und Kabeln besteht. Im Bausatz befinden sich deshalb einige flauschige Dinge, die jetzt vorgestellt werden.   
 
 ![Nähsachen](http://www.nikolairadke.de/Nokolino/nokolino_huelle1.jpg)
 
