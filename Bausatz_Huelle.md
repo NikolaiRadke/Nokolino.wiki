@@ -8,7 +8,7 @@ Damit das kantige Innere zu einem echten Monster wird, braucht es eine Hülle. N
 Die kuschelige Hülle. Hier wird das Schnittmuster aufgesteckt und der Stoff ausgeschnitten. Wer mag, kann Nokolino aber auch ganz anders bauen.  
 
 **Microfleece**   
-In diesen Stoff wird das Innenleben eingenäht, um es for der Füllwatte zu schützen und stabil zu halten.  
+In diesen Stoff wird das Innenleben eingenäht, um es vor der Füllwatte zu schützen und stabil zu halten.  
   
 **Füllwatte**  
 Damit wird Nokolino erst so richtig weich. Und sie schützt das Innenleben vor Stürzen und rabiaten Menschenhänden.  
