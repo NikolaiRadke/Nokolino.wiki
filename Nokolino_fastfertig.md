@@ -24,7 +24,7 @@ Nicht vergessen, ein vierter Taster liegt ja noch rum. Anlöten, Pins kürzen, f
   
 ### Pins kürzen und schleifen  
   
-Alle unteren Pins sollen nun mit der Zange gekürzt werden, natürlich nicht die beiden für den Akku-Anschluss, das wäre töricht. Schnipp Schnapp. Dann werden sie mit dem beigefügten **Schleifpapier** behandelt.  Sie sollen nicht verschwinden, sondern nur abgerundet werden.  
+Alle unteren Pins sollen nun mit der Zange gekürzt werden, natürlich nicht die beiden für den Akku-Anschluss, das wäre töricht. Schnipp Schnapp. Dann werden sie mit dem beigefügten **Schleifpapier** behandelt.  Sie sollen nicht verschwinden, sondern nur abgerundet werden. Sollte die schicke Platine dabei Kratzer abbekommen, macht das nichts, die sieht man später nicht.    
   
 ## Akku
   
