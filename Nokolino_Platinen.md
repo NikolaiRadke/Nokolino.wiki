@@ -7,7 +7,7 @@ eingesetzt.
 
 Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** auf die Platinen angebracht.
   
-Beim **Lademodul** fehlen jedoch die Beinchen: Einfach etwas vom roten, vorjher abisolierten Draht durch die Lötstellen führen und etwas zum Fixieren umbiegen, dann oben und unten anlöten und dann kürzen. Nicht zu großzügig mit dem Draht sein, der wird später noch gebraucht. Alternativ kann auch das Modul mit Einzelpins versehen und aufgelötet werden. Bitte nicht direkt nur mit Lötzinn auflöten, das könnte zu heiß werden und die Lötpads ablösen.    
+Beim **Lademodul** fehlen jedoch die Beinchen: Einfach etwas vom roten, vorher abisolierten Draht durch die Lötstellen führen und etwas zum Fixieren umbiegen, dann oben und unten anlöten und dann kürzen. Nicht zu großzügig mit dem Draht sein, der wird später noch gebraucht. Alternativ kann auch das Modul mit Einzelpins versehen und aufgelötet werden. Bitte nicht direkt nur mit Lötzinn auflöten, das könnte zu heiß werden und die Lötpads ablösen.    
   
 Das **MP3-Modul** hat nur auf einer Seite Pins und somit stark Schlagseite. Hier kann einfach das **Klebepad** zwischen Modul und Platine geklemmt und nach dem Einlöten rausgezogen werden.   
 
