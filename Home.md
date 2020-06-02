@@ -17,7 +17,7 @@ Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der H
   
 Eine Kleinigkeit wäre da doch: Zum Aufladen benötigt Nokolino ein handelsübliches Handyladegerät mit **Micro-USB-Anschluss**. Da diese Ladegeräte in 99% aller Haushalte zu finden sind, ist es hier nicht dabei. Wer keines zuhause hat, kann sich aber für sehr wenig Geld überall eins kaufen.  
 
-Zum Zusammenbau braucht es natürlich **Werkzeug**. Je nach Bausatz is schon welches enthalten. Benötigt wird:
+Zum Zusammenbau braucht es natürlich **Werkzeug**. Je nach Bausatz ist schon welches enthalten. Benötigt wird:
 * **Lötkolben** zum Auflöten der Komponenten und Kabel.  
 * **Lötzinn** zum - richtig - Löten. Gutes Lot ist täglich Brot. Boah, ist der Reim schlecht.    
 * **Zange** zum Abisolieren und Schneiden der Kabel sowie zum Kürzen der Pins.  
