@@ -14,7 +14,7 @@ Zunächst werden zwei kurze **Drahtleitungen** an die Anschlüsse auf der Platin
   
 ![USB verbinden](http://www.nikolairadke.de/Nokolino/usb_verbinden.jpg)
   
-Die Drähte werden oben in die beiden **mittleren** Anschlüsse des Steckers gesteckt. Dann wird der Verschluss zugeschnappt und die Drähte rechts und links vorischtig zur Seite gebogen. Warum Draht? Liste ist zu feinadrig. Damit können leicht Adern in ein den falschen Anschluss geraten und kurzschlüsse verursachen.  
+Die Drähte werden oben in die beiden **mittleren** Anschlüsse des Steckers gesteckt. Dann wird der Verschluss zugeschnappt und die Drähte rechts und links vorsichtig zur Seite gebogen. Warum Draht? Litze ist zu feinadrig. Damit können leicht Adern in den falschen Anschluss geraten und Kurzschlüsse verursachen.  
   
 Das ist vielleicht nicht die eleganteste Lösung, aber sie funktioniert prima. Wer das testen möchte, muss Nokolinos UBS-Port mit einem Computer verbinden, den Akku anstecken und einschalten. Anstelle des **Piep** sollte sich ein Fenster mit den 164 Sprachdateien auf dem Modul öffnen.  
   
