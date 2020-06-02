@@ -60,4 +60,4 @@ Alle anderen [starten hier](Was-kann-Nokolino).
 [Optionale Features](Optional)   
 [Der ATtiny](Attiny)  
 [MP3s aufspielen](MP3s-aufspielen)  
-[NOKOlino in Make Magazin](NOKOlino-Make)
+[Nokolino in Make Magazin](Nokolino-Make)
