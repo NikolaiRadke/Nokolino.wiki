@@ -10,7 +10,7 @@ Wenn rumsitzen und ab und an einen Kommentar von sich geben ein Können ist, so 
 
 ### Ah ja. Und was kann er ...rein technisch?
   
-Wenn eingeschaltet ist, so sagt er statistisch alle zehn Minuten etwas zufällig ausgewähltes. Das ist doch eine ganze Menge für ein Stoffmonster!
+Wenn eingeschaltet ist, sagt er statistisch alle zehn Minuten etwas zufällig ausgewähltes. Das ist doch eine ganze Menge für ein Stoffmonster!
   
 **Bauchtaste**  
   
