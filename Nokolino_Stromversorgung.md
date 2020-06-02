@@ -1,6 +1,6 @@
 # Teil 2: Stromversorgung  
   
-Nokolino stillt seinen Hunger mit einem **1200mAh-Akku**, der über das **Lademodul** aufgeladen wird. Akku und Modul haben ensprechende Überlade- und Überlastungsschutzschaltungen und sind somit sicherer als jede günstige Powerbank, also keine Angst. Einen Step-Up, wie bei Noko, braucht Nokolino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt Nokolino etwa ein nis zwei Stunden vorher, bei 3,5V, mit einem *Piep*.  
+Nokolino stillt seinen Hunger mit einem **1200mAh-Akku**, der über das **Lademodul** aufgeladen wird. Akku und Modul haben ensprechende Überlade- und Überlastungsschutzschaltungen und sind somit sicherer als jede günstige Powerbank, also keine Angst. Einen Step-Up, wie bei Noko, braucht Nokolino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt Nokolino etwa ein bis zwei Stunden vorher, bei 3,5V, mit einem *Piep*.  
 
 ### USB-Port
 
