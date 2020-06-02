@@ -15,11 +15,11 @@ Beim **Sockel** auf die Kerbe achten!
   
 **Vier Kabel** für **USB+**, **USB-**, **D+** und **D-** sowie zweimal **On/Off** für den **Schalter** werden, großzügig bemessen, an die entsprechenden Anschlüsse gelötet und nach unten geführt. 
 
-Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch die beiden **Löcher** geführt, um die vier Kabel festzuhalten. Ein Seitenschneider stutzt den Schlingel zurecht.  
-
 Bei den **Tastern** darauf achten, dass sie schön gerade sitzen, damit die obere Platine ebenfalls gerade aufliegen kann. Den vierten Taster vor dem USB-Port des **MP3-Moduls** nicht nicht auflöten, sonst wird das anbringen des USB-Steckers zu fummelig.  
   
 Der **Lautsprecher** wird nun mithilfe der (längeren) **M2 8mm-Schrauben** und den **Muttern** an die **obere Platine** geschraubt und mit der **Hauptplatine** an **+** und **-** verbunden. *Moment mal!* Es gibt doch bei Mono gar kein Plus und Minus. Das ist richtig, aber die Beschriftung spart Rückfragen.     
+  
+Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch die beiden **Löcher** geführt, um die vier Kabel festzuhalten. Ein Seitenschneider stutzt den Schlingel zurecht.  
   
 ![NPlatinen](http://www.nikolairadke.de/Nokolino/bau_platinen.jpg)  
 
