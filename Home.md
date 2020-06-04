@@ -10,7 +10,7 @@ Herzlichen Glückwunsch! Dieser Bausatz ist eine Tüte purer Macht! Halten wir u
 
 Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. Wird nur ein einziges Lied über USB aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.
   
-![NOKOlino stilisiert](http://www.nikolairadke.de/Nokolino/nokolino.png)
+![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino.png)
   
 ### Voraussetzungen  
 Nokolinos Bau nimmt etwa **eine bis zwei Stunden** in Anspruch, das Nähen der Hülle ca. **noch eine Stunde**. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine (oder ausdauernde Hände) und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Im Bausatz befindet sich **sämtliches Material**, was zum Bau benötigt wird. Der Microcontroller **ATtiny** ist vorprogrammiert und das MP3-Modul bereits mit dem **Nokolino-Sprachset** versehen. Es kann also sofort losgehen. Wer mag, kann aber auch ein anderes Sprachset nehmen.  
