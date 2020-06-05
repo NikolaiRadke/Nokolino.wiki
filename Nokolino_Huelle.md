@@ -24,7 +24,7 @@ Vorsichtig die Hülle um Nokolino ziehen. Den **Schalter** in die **rechte Pfote
   
 Beim Schließen der Hülle von Hand darauf achten, dass hinterher wirklich nur der **USB-Anschluss** herausschaut. Dazu den Stoff mit eingeklappter Nahtzugabe mit vielen kleinen Stichen möglichst eng um die USB-Anschluss herum nähen. Es hilft, die vordern beiden **kleinen Löcher**, durch die gerade so eine Nadel passt, zur Fixierung mit zu nutzen. Das ist etwas fummelig, aber notwendig, um den Anschluss sicher zu fixieren.  
   
-![NOKOlino Schalter](http://www.nikolairadke.de/Nokolino/usb_vernaehen.jpg)  
+![Nokolino Schalter](http://www.nikolairadke.de/Nokolino/usb_vernaehen.jpg)  
   
 Dann noch einmal mit Füllwatte nachmodellieren, denn Nokollino wird jetzt mit den letzten Nähten geschlossen, eingeschaltet und getestet.  
 
