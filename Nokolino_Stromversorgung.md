@@ -28,6 +28,6 @@ Nun ist eigentlich schon fast alles fertig. Fast. Der **Attiny** muss in den Soc
   
 ## Und weiter
 
-Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für laden oder blau für aufgeladen. **Hinweis:** Die LEDs des Lademoduls können durch den Stoff scheinen. So kann man sehen, ob NOKOlino noch geladen wird. Wen das stört, kann sie mit etwas Textil- oder Isolierband abkleben. Du bist fast fertig, Nokolino! 
+Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für laden oder blau für aufgeladen. **Hinweis:** Die LEDs des Lademoduls können durch den Stoff scheinen. So kann man sehen, ob Nokolino noch geladen wird. Wen das stört, kann sie mit etwas Textil- oder Isolierband abkleben. Du bist fast fertig, Nokolino! 
   
 Es geht zu [Teil 3: Abschließende Arbeiten](Nokolino_fastfertig)  
