@@ -8,7 +8,7 @@ Sein Akku sollte bei 1200mAh etwa drei Tage halten. Wird er via USB geladen, erg
   
 ### Noch was?
   
-Ja! Als Teil der Noko und Nokolino-Familie bitte ein **Foto** von ihm machen und an folgende Emailadresse schicken:
+Ja! Als Teil der Noko- und Nokolino-Familie bitte ein **Foto** von ihm machen und an folgende Emailadresse schicken:
 [kontakt@nikolairadke.de](mailto:kontakt@nikolairadke.de).  
 
 ### Das reicht noch nicht!  
