@@ -6,7 +6,7 @@ Nokolino ist erwacht - herrlich! Jetzt kommen noch ein paar Kleinigkeiten und er
   
 Damit Nokolino ein neues Sprachset bekommen kann, muss der USB-Port des MP3-Moduls mit der Platine verbunden werden. Wer dafür keinen Bedarf hat, kann diesen Teil überspringen.  
   
-Die notwendigen Datenkabel wurden bereits zum kleinen grünen USB-Anschluss nach draußen gelegt. Die meisten USB-Stecker sindt derart fummelig, dass es für Sterbliche fast zu schwer ist, sie zu verlöten. Daher liegt diesem Bausatz ein **lötfreier USB-Stecker bei**. Davon wird nur der Stecker selber benötigt, das Metallteil kann umweltgerecht entsorgt oder als Modeschmuck zum Upcycling freigegeben werden.  
+Die notwendigen Datenkabel wurden bereits zum kleinen grünen USB-Anschluss nach draußen gelegt. Die meisten USB-Stecker sindt derart fummelig, dass es für Sterbliche fast zu schwer ist, sie zu verlöten. Daher liegt diesem Bausatz ein **lötfreier USB-Stecker** bei. Davon wird nur der Stecker selber benötigt, das Metallteil kann umweltgerecht entsorgt oder als Modeschmuck zum Upcycling freigegeben werden.  
 
 Zunächst werden zwei kurze **Drahtleitungen** an die Anschlüsse auf der Platine vor dem MP3-Modul von unten durchgesteckt und von oben einglötet. Der Draht sollte ca. **3,5cm** lang sein und anschließend am anderen Ende drei, vier Millimeter abisoliert werden. Dann wird er Stecker in den USB-Port gesteckt. 
 
