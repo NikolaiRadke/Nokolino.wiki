@@ -24,7 +24,7 @@ Zum Zusammenbau braucht es natürlich **Werkzeug**. Je nach Bausatz ist schon we
 * **Zange** zum Abisolieren und Schneiden der Kabel sowie zum Kürzen der Pins.  
 * **Entlötpumpe** zur Fehlerkorrektur. Braucht nicht jeder, Nokolinos Erschaffer hingegen ständig.  
 * **Kleiner Kreuzschlitzschraubenzieher** (z.B. PH0 oder PH1) zum Verschrauben der Platinen und des Lautsprechers.  
-* **Optionel: Multimeter** zum Testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.  
+* **Optional: Multimeter** zum Testen und zur Fehlersuche. Ist nicht unbedingt notwendig, aber immer fürchterlich praktisch.  
 * **Optional: Helfende Hand** zum leichteren Verbauen.  
 
 Für Nokolinos Monsterhülle braucht es ebenfalls einige Dinge:  
