@@ -21,7 +21,7 @@ Der **Lautsprecher** wird nun mithilfe der (längeren) **M2 8mm-Schrauben** und 
   
 Als **Zugentlastung** wird der **Kabelbinder** mit Verschluss nach oben durch die beiden **Löcher** geführt, um die vier Kabel festzuhalten. Ein Seitenschneider stutzt den Schlingel zurecht.  
   
-![NPlatinen](http://www.nikolairadke.de/Nokolino/bau_platinen.jpg)  
+![Nokolinos Platinen](http://www.nikolairadke.de/Nokolino/bau_platinen.jpg)  
   
 ### He! Da fehlt ja was!  
   
