@@ -4,7 +4,7 @@ Das ist die Bauanleitung für Nokolino aus dem **Bausatz**. Wer Handarbeit vorzi
 
 Was ist neu?  
 **10.06.2020** Der **Bausatz** inklusive Werkzeug und Online-Workshop-Zugang ist [hier](https://maker-faire.de/workshops/bauset-workshops/) verfügbar!    
-Mehr Neues? [Hier](https://github.com/NikolaiRadke/Nokolino/wiki/Neues-im-Wiki)   
+Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Nokolino/wiki/Neues-im-Wiki)   
   
 # Erschaffe ein Monster!
 
