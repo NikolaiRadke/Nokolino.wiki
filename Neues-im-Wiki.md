@@ -4,5 +4,6 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 # 2020
   
-* **10.06.2020** Der Bausatz ist bei Heise erhältlich!  
+* **25.06.2020** Der Spielwerkmodus wurde verbessert und das Wiki angepasst.  
+* **23.06.2020** Der Bausatz ist im heise shop erhältlich!  
 * **01.06.2020** Das Wiki ist fertig gestellt!  
