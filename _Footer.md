@@ -1,1 +1,1 @@
-Letzte Änderung: 01.06.2020
+Letzte Änderung: 25.06.2020
