@@ -10,7 +10,7 @@ Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Nokolino/wiki/Neues-im-Wiki)
 
 Herzlichen Glückwunsch! Dieser Bausatz ist eine Tüte purer Macht! Halten wir uns nicht mit blinken LEDs, klickenden Relais und pieksenden Dupond-Steckern auf, erschaffen wir Leben! Erschaffen wir ein Monster! Erschaffen wir Nokolino! Nokolino ist frech und redet fröhlich mit seiner Umgebung. Ohne WLAN, ohne Display, ohne Schnickschnack, nur mit einem Ein- und Ausschalter sowie einem großen Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist auch für weniger begabte Hände, wie die seines Erfinders, sehr leicht zu bauen.
 
-Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. Wird nur ein einziges Lied über USB aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.
+Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. Wird Anzahl an Dateien, als ein Sprachset (164) hat, über USB aufgespielt, geht Nokolino automatisch in den Spielwerkmodus.
   
 ![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino.png)
   
