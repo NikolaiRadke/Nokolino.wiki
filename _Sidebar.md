@@ -21,4 +21,5 @@
 [Optionale Features](Optional)   
 [ATtiny programmieren](Attiny_programmieren)  
 [Sprachset aufspielen](Sprachset)  
-[Nokolino in Make Magazin](Nokolino-Make)
+[Nokolino in Make Magazin](Nokolino-Make)  
+[Nokolino im heise Shop](https://maker-faire.de/workshops/bauset-workshops/)  
