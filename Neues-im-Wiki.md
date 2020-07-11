@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 # 2020
   
+* **11.07.2020** Die Workshops sind am **23.07.2020** und am **09.08.2020**.  
 * **25.06.2020** Der Spielwerkmodus wurde verbessert und das Wiki angepasst.  
 * **23.06.2020** Der Bausatz ist im heise shop erhältlich!  
 * **01.06.2020** Das Wiki ist fertig gestellt!  
