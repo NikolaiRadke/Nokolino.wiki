@@ -1,4 +1,4 @@
-# Abschließende Arbeiten
+# Teil 3: Abschließende Arbeiten
   
 Nokolino ist erwacht - herrlich! Jetzt kommen noch ein paar Kleinigkeiten und er kann seine neue Hülle beziehen. Aber zunächst: Bitte den **Akku** wieder abziehen. Wegen der Sicherheit. 
 
