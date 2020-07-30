@@ -63,5 +63,5 @@ Alle anderen [starten hier](Was-kann-Nokolino).
 [Optionale Features](Optional)   
 [Der ATtiny](Attiny)  
 [MP3s aufspielen](MP3s-aufspielen)  
-[Nokolino in Make Magazin](Nokolino-Make)
+[Nokolino in Make Magazin](Nokolino-Make)  
 [Nokolino im heise Shop](https://maker-faire.de/workshops/bauset-workshops/)  
