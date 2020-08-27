@@ -3,7 +3,7 @@
 Das ist die Bauanleitung für Nokolino aus dem **Bausatz**. Wer Handarbeit vorzieht, sollte zum alten [Nokolino](https://github.com/NikolaiRadke/Nokolino_diy/wiki) wechseln.  
 
 Was ist neu?  
-**10.06.2020** Der **Bausatz** inklusive Werkzeug und Online-Workshop-Zugang ist [hier](https://maker-faire.de/workshops/bauset-workshops/) verfügbar!    
+**28.08.2020** Der **Bausatz** inklusive Werkzeug und das Tutorial sind  im [Heise Shop](https://shop.heise.de/katalog/nokolino-paket-bausatz-video-tutorial) verfügbar!    
 Mehr Neues? [Hier.](https://github.com/NikolaiRadke/Nokolino/wiki/Neues-im-Wiki)   
   
 # Erschaffe ein Monster!
