@@ -3,7 +3,8 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Nokolino/blob/master/NEWS.md)  
 
 # 2021
-* **17.01.2020** Im Shop sind nur noch 13 Bausätze vorhanden! Schnell schnell, sonst sind sie alle weg!  
+* **16.03.3021** Zum Auflöten des Lademoduls eigenen sich hervorragend Lötnägel. Das Wiki wurde ergänzt.
+* **17.01.2021** Im Shop sind nur noch 13 Bausätze vorhanden! Schnell schnell, sonst sind sie alle weg!  
 
 # 2020
   
