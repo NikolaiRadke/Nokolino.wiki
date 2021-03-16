@@ -9,7 +9,7 @@ Nun geht es um die Wurst! Die **Bauteile** werden gemäß der **Beschriftung** a
   
 Beim **Lademodul** fehlen jedoch die Beinchen: Einfach etwas vom roten, vorher abisolierten Draht (nicht Litze) durch die Lötstellen führen und etwas zum Fixieren umbiegen, dann oben und unten anlöten und dann kürzen. Nicht zu großzügig mit dem Draht sein, der wird später noch gebraucht. Bitte nicht direkt nur mit Lötzinn auflöten, das könnte zu heiß werden und die Lötpads ablösen. 
   
-Alternativ **Lötnägel** (nicht im Bausatz enthalten):   
+**Alternativ Lötnägel** (nicht im Bausatz enthalten):   
 Die **Lötnägel** in das Modul und dann das Modul auf die Platine aufstecken. Die Nägel können debei etwas zurechtgebogen werden. Anschließend von oben das Modul mit den Nägeln und von unten mit der Platine verlöten.  
 ![Lötnägel](http://www.nikolairadke.de/Nokolino/loetnaegel.png)  
   
