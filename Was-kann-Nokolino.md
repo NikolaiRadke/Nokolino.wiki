@@ -47,4 +47,4 @@ Ja! Es gibt noch einige optionale Features, die im entsprechenden [Kapitel](Opti
   
 ## Weiter geht's
   
-Genau. Weiter geht es mit der Beschreibung des [Bausatzes](Nokolino-Bausatz).
+Genau. Weiter geht es mit der Beschreibung des [Bausatzes](Bauteile).
